@@ -9,7 +9,7 @@
 
 name = "youssef azazy" 
 age = 19
-rank = 8
+rank = 8.0
 bank_money = 80393949858
 
 print("my name's : {:s} \nmy age is: {:d} & rank: {:.2f} ".format(name ,age , rank))
@@ -84,14 +84,14 @@ print(139 // 20)        # 6
 print(140 // 20)        # 7
 print(142 // 20)        # 7
 
-a = int(input())
-b = int(input())
+a = int(input("Enter a: "))
+b = int(input("Enter b: "))
 
 print (f" a + b = {a+b} \na - b = {a-b}")
 print (f" a * b = {a*b} \na / b = {a/b:.2f}")
 print (f" a // b = {a//b} \na % b = {a%b} \na ** b = {a**b}" )
 
 
-all_time = int(input("Enter a time of minutes"))
+all_time = int(input("Enter time in minutes: "))
 
 print ("{} hours {} minutes".format(all_time // 60 ,all_time % 60))
