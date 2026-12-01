@@ -1,45 +1,48 @@
-# Python Practice 🐍
+# CS50P Day Zero 🐍
 
-My daily Python practice, from zero to professional. I follow the **Elzero Web School** "Mastering Python" playlist (3 videos per day), then write the code again from memory and change it.
+I am starting Python again from zero, from day one, with Harvard's **CS50P** (CS50's Introduction to Programming with Python).
+
+Every lecture gets its own folder. I watch the lecture, close it, write the code from memory, then solve the problem set.
 
 ## 📁 Structure
 
 ```
-python-practice/
-├── week-01/        daily exercises + the weekly project
-├── week-02/
+CS50-day-zero-python/
+├── week-00/        Functions, Variables
+├── week-01/        Conditionals
+├── week-02/        Loops
 ├── ...
-└── projects/       the bigger portfolio projects, one folder each
+├── week-09/        Et Cetera
+└── Elzero_Course/  my old work from the Elzero Web School course (kept as an archive)
 ```
 
-Each `week-XX` folder has a `README.md` with the daily plan. The plan follows the video order, so a topic can move to another day. My solutions go in the same folder as `Day_01.py`, `Day_02.py` and so on. HackerRank solutions go in `hackerrank_*.py` files.
-
-## 🔁 My daily routine (3 hours)
-
-| Time | What I do |
-|---|---|
-| 30 min | Watch 3 videos |
-| 90 min | Close the video, write the code from memory, then change it |
-| 30 min | Course assignments |
-| 30 min | Review, then commit to this repo |
+Each `week-XX` folder has a `README.md` with the topics and a checklist for the problem set. My solutions go in the same folder.
 
 ## 📈 Progress
 
-| Week | Topics | Project | Status |
-|---|---|---|---|
-| [1](week-01) | Types, escape characters, strings, formatting | [Student ID card](projects/student-id-card) | 🟨 Project done, exercises open |
-| [2](week-02) | Numbers, input, lists intro | Bill splitter + Unit converter | ⬜ |
+| Week | Topic | Status |
+|---|---|---|
+| 0 | Functions, Variables | ⬜ |
+| 1 | Conditionals | ⬜ |
+| 2 | Loops | ⬜ |
+| 3 | Exceptions | ⬜ |
+| 4 | Libraries | ⬜ |
+| 5 | Unit Tests | ⬜ |
+| 6 | File I/O | ⬜ |
+| 7 | Regular Expressions | ⬜ |
+| 8 | Object-Oriented Programming | ⬜ |
+| 9 | Et Cetera | ⬜ |
 
 ## ✍️ Commit messages
 
 One commit per day, with a clear message:
 
 ```
-Add week 1 day 3: string escape exercises
+Add week 0: indoor voice and playback speed
 ```
 
 ## ▶️ How to run
 
 ```bash
-python week-01/Day_01.py
+python week-00/indoor.py
 ```
