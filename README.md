@@ -13,10 +13,19 @@ CS50-day-zero-python/
 ├── week-02/        Loops
 ├── ...
 ├── week-09/        Et Cetera
+├── Reviews/        my own review of each day, written in my words
 └── Elzero_Course/  my old work from the Elzero Web School course (kept as an archive)
 ```
 
 Each `week-XX` folder has a `README.md` with the topics and a checklist for the problem set. My solutions go in the same folder.
+
+## 🗂️ What is inside
+
+| Folder | Content |
+|---|---|
+| [`week-00`](week-00) | Week 0 topics, the student info program (`Day_01.py`) |
+| [`Reviews`](Reviews) | Daily reviews, for example [`Day_01_Review.py`](Reviews/Day_01_Review.py) |
+| [`Elzero_Course`](Elzero_Course) | Archive of my first attempt: days 1 to 5, the student ID card project and the old plans |
 
 ## 📈 Progress
 
@@ -45,5 +54,5 @@ Fix week 0: typo in review notes
 ## ▶️ How to run
 
 ```bash
-python week-00/student_info.py
+python week-00/Day_01.py
 ```

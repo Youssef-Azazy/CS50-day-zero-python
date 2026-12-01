@@ -1,5 +1,7 @@
 # Week 2: Numbers, Input and Lists
 
+> Archive: this is the old Elzero Web School plan. See the [archive index](../README.md).
+
 The lesson ranges in the course may be a little different from my topics. Move an exercise to a different day if the video comes on another day.
 
 Rule for every day: watch the 3 videos, close them, write the code **from memory**, then change it.

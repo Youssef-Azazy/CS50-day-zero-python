@@ -10,7 +10,7 @@ Week 1 project. It prints a formatted student ID card and calculates the graduat
 ## How to run
 
 ```bash
-python projects/student-id-card/main.py
+python Elzero_Course/student-id-card/main.py
 ```
 
 ## Example output
@@ -27,7 +27,6 @@ Graduation : 2031
 Years left : 4
 ==================================================
 ```
-
 
 ## Ideas to change it
 - [ ] Use `input()` when it comes in the course.

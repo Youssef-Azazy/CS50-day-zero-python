@@ -1,5 +1,7 @@
 # Projects
 
+> Archive: this is the old projects plan from the Elzero Web School attempt. See the [archive index](../README.md).
+
 Every project has its own folder with a README: what it does, how to run it, and an example. From week 3 I add tests with `pytest`, and clean code with type hints.
 
 ## Weekly projects

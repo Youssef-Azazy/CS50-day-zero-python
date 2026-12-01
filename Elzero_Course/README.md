@@ -1,4 +1,8 @@
-# Week 1: Basics, Variables and Strings
+# Elzero Course (Archive): Week 1, Basics, Variables and Strings
+
+> This folder keeps my first attempt with the Elzero Web School "Mastering Python" playlist. The files are kept as they were. The new journey is with CS50P, in the `week-XX` folders at the root of the repo.
+>
+> Also in this archive: [`week-02`](week-02) (the old week 2 plan), [`projects`](projects) (the old projects plan) and [`student-id-card`](student-id-card) (the week 1 project).
 
 Rule for every day: watch the 3 videos, close them, write the code **from memory**, then change it. Do the exercises below after that.
 
@@ -41,7 +45,7 @@ Files: `Day_05.py`
 - [ ] Go over the week and finish any exercise that is still open.
 
 ## 🏁 Weekly project: Student ID Card
-Done in [`projects/student-id-card`](../projects/student-id-card). Build a program that prints a nicely formatted ID card: name, major and year. It must also calculate the graduation year and print it.
+Done in [`student-id-card`](student-id-card). Build a program that prints a nicely formatted ID card: name, major and year. It must also calculate the graduation year and print it.
 
 Requirements:
 - Use variables and f-strings.
