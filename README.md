@@ -22,7 +22,7 @@ Each `week-XX` folder has a `README.md` with the topics and a checklist for the 
 
 | Week | Topic | Status |
 |---|---|---|
-| 0 | Functions, Variables | ⬜ |
+| 0 | Functions, Variables | 🟨 In progress |
 | 1 | Conditionals | ⬜ |
 | 2 | Loops | ⬜ |
 | 3 | Exceptions | ⬜ |
@@ -35,14 +35,15 @@ Each `week-XX` folder has a `README.md` with the topics and a checklist for the 
 
 ## ✍️ Commit messages
 
-One commit per day, with a clear message:
+One commit per day, written in the imperative with a short scope:
 
 ```
-Add week 0: indoor voice and playback speed
+Add week 0: student info program
+Fix week 0: typo in review notes
 ```
 
 ## ▶️ How to run
 
 ```bash
-python week-00/indoor.py
+python week-00/student_info.py
 ```
