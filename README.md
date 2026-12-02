@@ -1,151 +1,114 @@
-🐍 CS50P — My Python Learning Journey
+# CS50P — Python Learning Journey
 
-Welcome to my Python learning repository!
+A practical learning repository documenting my progress through **[Harvard's CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/)**.
 
-I'm learning Python from the ground up through "Harvard University's CS50's Introduction to Programming with Python (CS50P)" (https://cs50.harvard.edu/python/).
+This repository brings together weekly lecture practice, problem sets, review notes, and independent projects. The goal is to build a reliable foundation in Python and problem-solving through deliberate practice.
 
-This repository documents my learning process, programming exercises, problem sets, personal projects, and progress throughout the course.
+## 🎯 Learning Objectives
 
-My objective is not simply to complete the lectures, but to develop a strong understanding of programming fundamentals and build practical problem-solving skills.
+- Develop a strong understanding of Python fundamentals.
+- Learn to decompose problems and implement solutions independently.
+- Write readable, maintainable code.
+- Practice debugging, testing, and improving programs.
+- Build small projects that apply concepts from the course.
+- Establish foundations for further study in software engineering and AI.
 
----
+## 📚 Course Progress
 
-🎯 Learning Goals
+| Week | Main topics | Status |
+|---|---|---|
+| Week 00 | Functions, variables, expressions | 🟡 In progress |
+| Week 01 | Conditionals | ⬜ Not started |
+| Week 02 | Loops | ⬜ Not started |
+| Week 03 | Exceptions | ⬜ Not started |
+| Week 04 | Libraries | ⬜ Not started |
+| Week 05 | Unit tests | ⬜ Not started |
+| Week 06 | File I/O | ⬜ Not started |
+| Week 07 | Regular expressions | ⬜ Not started |
+| Week 08 | Object-oriented programming | ⬜ Not started |
+| Week 09 | Et Cetera | ⬜ Not started |
 
-- Build a solid foundation in Python.
-- Understand programming concepts rather than memorize syntax.
-- Improve logical thinking and problem-solving skills.
-- Practice writing clean, readable, and maintainable code.
-- Complete practical exercises and projects.
-- Develop strong Software Engineering foundations.
-- Prepare for my long-term goal of specializing in AI Engineering.
+*Progress is updated as I work through the course.*
 
----
+## 🧩 Problem Sets
 
-📚 Course Progress
+### Problem Set 0 — Completed
 
-I'm following the official CS50P curriculum.
+The first problem set contains five exercises:
 
-Week| Topics| Status
-Week 00| Functions, Variables| 🟡 In Progress
-Week 01| Conditionals| ⬜ Not Started
-Week 02| Loops| ⬜ Not Started
-Week 03| Exceptions| ⬜ Not Started
-Week 04| Libraries| ⬜ Not Started
-Week 05| Unit Tests| ⬜ Not Started
-Week 06| File I/O| ⬜ Not Started
-Week 07| Regular Expressions| ⬜ Not Started
-Week 08| Object-Oriented Programming| ⬜ Not Started
-Week 09| Et Cetera| ⬜ Not Started
+| Exercise | Concepts practiced |
+|---|---|
+| [Indoor Voice](Problem%20Sets/Problem%20Set%200/indoor.py) | String methods and lowercase conversion |
+| [Playback](Problem%20Sets/Problem%20Set%200/playback.py) | String splitting and joining |
+| [Making Faces](Problem%20Sets/Problem%20Set%200/faces.py) | String replacement |
+| [Einstein](Problem%20Sets/Problem%20Set%200/einstein.py) | Arithmetic operations and exponentiation |
+| [Tip Calculator](Problem%20Sets/Problem%20Set%200/tip.py) | Functions, numeric conversion, and formatted output |
 
-Progress is updated as I complete each part of the curriculum.
+More problem sets will be added as I progress through CS50P.
 
----
+## 🛠️ Projects
 
-🧠 My Learning Method
+### [Calculator](Projects/calculator.py)
 
-I follow a practical, active-learning approach:
+A small command-line practice program that currently includes:
+- Adding two user-provided numbers.
+- Rounding and formatting numeric output.
+- Calculating the square of an integer using a function and `return`.
 
-1. Watch: Study the lecture and understand the concepts.
-2. Reproduce: Close the lecture and write the examples from memory.
-3. Experiment: Modify the code and test different inputs and outputs.
-4. Practice: Solve exercises and problem sets independently.
-5. Review: Identify mistakes and revisit concepts that need improvement.
-6. Document: Record what I learned and track my progress.
+This project is an evolving exercise. I plan to improve its structure and functionality as I learn more Python.
 
-The goal is to understand how and why the code works, not just make it run.
+## 📝 Reviews & Lecture Practice
 
----
+- **[Reviews](Reviews/README.md):** Short written reviews to reinforce concepts and record what I understand.
+- **[Week 00](week-00):** Lecture practice and code examples, including `Day_02.py`.
 
-📂 Repository Structure
+## 📂 Repository Structure
 
+```text
 CS50-day-zero-python/
-│
-├── Elzero_Course/
-│   └── Previous learning attempts and practice
-│
-├── Reviews/
-│   └── Daily learning notes and reviews
-│
-├── week-00/
-│   └── Functions and Variables
-│
-├── week-01/
-│   └── Conditionals
-│
-├── week-02/
-│   └── Loops
-│
-├── week-03/
-│   └── Exceptions
-│
-├── week-04/
-│   └── Libraries
-│
-├── week-05/
-│   └── Unit Tests
-│
-├── week-06/
-│   └── File I/O
-│
-├── week-07/
-│   └── Regular Expressions
-│
-├── week-08/
-│   └── Object-Oriented Programming
-│
-├── week-09/
-│   └── Et Cetera
-│
+├── Elzero_Course/       # Previous Python learning and practice
+├── Reviews/             # Daily learning reviews
+├── week-00/             # CS50P Week 00 lecture practice
+├── week-01/             # Week 01 practice
+├── week-02/             # Week 02 practice
+├── week-03/             # Week 03 practice
+├── week-04/             # Week 04 practice
+├── week-05/             # Week 05 practice
+├── week-06/             # Week 06 practice
+├── week-07/             # Week 07 practice
+├── week-08/             # Week 08 practice
+├── week-09/             # Week 09 practice
+├── Problem Sets/
+│   └── Problem Set 0/   # Completed CS50P exercises
+├── Projects/
+│   └── calculator.py    # Independent practice project
 └── README.md
+```
 
-Folder Overview
+## 🧠 Learning Workflow
 
-- Elzero_Course: Archive of my previous Python learning attempts and practice.
-- Reviews: Daily reviews written in my own words to reinforce my understanding.
-- week-00 to week-09: Course materials, exercises, practice code, and solutions organized by week.
+1. **Study** — Follow the lecture and identify the key concepts.
+2. **Recall** — Recreate examples without copying the original code.
+3. **Experiment** — Change inputs and test different cases.
+4. **Solve** — Work through exercises independently.
+5. **Review** — Analyze mistakes and revisit unclear concepts.
+6. **Build** — Apply what I have learned in small projects.
 
----
+## 🧰 Tools
 
-🛠️ Tools & Technologies
+- Python
+- Visual Studio Code
+- Git
+- GitHub
+- Harvard CS50P
 
-- Language: Python
-- Course: Harvard CS50P
-- Code Editor: Visual Studio Code
-- Version Control: Git
-- Repository Hosting: GitHub
+## 🔭 Next Steps
 
----
-
-📈 Progress Tracking
-
-I use this repository to document my progress and keep track of what I have learned.
-
-My progress includes:
-
-- Lecture notes and practical examples.
-- Independent coding exercises.
-- Problem set solutions.
-- Daily reviews.
-- Small programming projects.
-
-As I advance through the course, I will continue updating this repository with new work and projects.
+- Continue through the CS50P curriculum.
+- Strengthen functions, control flow, data structures, and problem-solving.
+- Expand existing projects as new concepts are learned.
+- Progress toward deeper software engineering and computer science foundations.
 
 ---
 
-🚀 What's Next?
-
-After completing CS50P, I plan to continue strengthening my Software Engineering and Computer Science foundations through programming practice, data structures, algorithms, and practical projects.
-
-This is an important first step toward my long-term goal of becoming an AI Engineer.
-
----
-
-🔗 Connect With Me
-
-- GitHub: "Youssef-Azazy" (https://github.com/Youssef-Azazy)
-- LinkedIn: "My LinkedIn Profile" (https://www.linkedin.com/)
-
----
-
-Learning from the fundamentals. Building through practice. Improving one step at a time.
+This repository is a work in progress and reflects my learning journey. I prioritize understanding, consistency, and continuous improvement.
