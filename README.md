@@ -1,114 +1,130 @@
 # CS50P — Python Learning Journey
 
-A practical learning repository documenting my progress through **[Harvard's CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/)**.
+A practical repository documenting my progress in **[Harvard's CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/)**.
 
-This repository brings together weekly lecture practice, problem sets, review notes, and independent projects. The goal is to build a reliable foundation in Python and problem-solving through deliberate practice.
+I use this repository to organize lecture practice, problem-set solutions, review notes, and small independent projects. My focus is on understanding programming fundamentals, solving problems independently, and writing clear Python code.
 
-## 🎯 Learning Objectives
+## Learning Goals
 
-- Develop a strong understanding of Python fundamentals.
-- Learn to decompose problems and implement solutions independently.
-- Write readable, maintainable code.
-- Practice debugging, testing, and improving programs.
-- Build small projects that apply concepts from the course.
-- Establish foundations for further study in software engineering and AI.
+- Build a solid foundation in Python and programming logic.
+- Strengthen problem-solving and debugging skills.
+- Practice writing readable, maintainable code.
+- Apply concepts through exercises and small projects.
+- Prepare for further study in software engineering and AI.
 
-## 📚 Course Progress
+## Course Progress
 
-| Week | Main topics | Status |
+| Course section | Topics | Status |
 |---|---|---|
-| Week 00 | Functions, variables, expressions | 🟡 In progress |
-| Week 01 | Conditionals | ⬜ Not started |
-| Week 02 | Loops | ⬜ Not started |
-| Week 03 | Exceptions | ⬜ Not started |
-| Week 04 | Libraries | ⬜ Not started |
-| Week 05 | Unit tests | ⬜ Not started |
-| Week 06 | File I/O | ⬜ Not started |
-| Week 07 | Regular expressions | ⬜ Not started |
-| Week 08 | Object-oriented programming | ⬜ Not started |
-| Week 09 | Et Cetera | ⬜ Not started |
+| Week 00 | Functions, variables, expressions, strings, and foundational practice | 🟡 In progress |
+| Week 01 | Conditionals | Not started |
+| Week 02 | Loops | Not started |
+| Week 03 | Exceptions | Not started |
+| Week 04 | Libraries | Not started |
+| Week 05 | Unit Tests | Not started |
+| Week 06 | File I/O | Not started |
+| Week 07 | Regular Expressions | Not started |
+| Week 08 | Object-Oriented Programming | Not started |
+| Week 09 | Et Cetera | Not started |
 
-*Progress is updated as I work through the course.*
+*The progress table reflects my current roadmap. I update it as I complete each section.*
 
-## 🧩 Problem Sets
+## Problem Sets
 
 ### Problem Set 0 — Completed
 
-The first problem set contains five exercises:
+Solutions for the five exercises in CS50P Problem Set 0:
 
-| Exercise | Concepts practiced |
+| Exercise | Main concepts |
 |---|---|
 | [Indoor Voice](Problem%20Sets/Problem%20Set%200/indoor.py) | String methods and lowercase conversion |
-| [Playback](Problem%20Sets/Problem%20Set%200/playback.py) | String splitting and joining |
+| [Playback](Problem%20Sets/Problem%20Set%200/playback.py) | Splitting and joining strings |
 | [Making Faces](Problem%20Sets/Problem%20Set%200/faces.py) | String replacement |
-| [Einstein](Problem%20Sets/Problem%20Set%200/einstein.py) | Arithmetic operations and exponentiation |
+| [Einstein](Problem%20Sets/Problem%20Set%200/einstein.py) | Arithmetic and exponentiation |
 | [Tip Calculator](Problem%20Sets/Problem%20Set%200/tip.py) | Functions, numeric conversion, and formatted output |
 
-More problem sets will be added as I progress through CS50P.
+## Week 00 — Practice
 
-## 🛠️ Projects
+These files contain lecture exercises and independent practice completed while working through my current learning stage.
 
-### [Calculator](Projects/calculator.py)
+| File | Description |
+|---|---|
+| [Day_01.py](week-00/Day_01.py) | Initial Python practice |
+| [Day_02.py](week-00/Day_02.py) | Functions, parameters, string methods, and f-strings |
+| [Day_03.py](week-00/Day_03.py) | Grade calculator and score validation |
+| [number_analyzer.py](week-00/number_analyzer.py) | Finds the maximum of three numbers and classifies each as positive, negative, or zero |
+| [eligibility_checker.py](week-00/eligibility_checker.py) | Checks eligibility using Boolean values and logical operators |
+| [Week 00 notes](week-00/README.md) | Notes and additional practice information |
 
-A small command-line practice program that currently includes:
-- Adding two user-provided numbers.
-- Rounding and formatting numeric output.
-- Calculating the square of an integer using a function and `return`.
+## Independent Projects
 
-This project is an evolving exercise. I plan to improve its structure and functionality as I learn more Python.
+Projects are kept separately from lecture-by-lecture practice.
 
-## 📝 Reviews & Lecture Practice
+| Project | Description |
+|---|---|
+| [Calculator](Projects/calculator.py) | Command-line arithmetic practice, numeric formatting, and a square function using `return` |
 
-- **[Reviews](Reviews/README.md):** Short written reviews to reinforce concepts and record what I understand.
-- **[Week 00](week-00):** Lecture practice and code examples, including `Day_02.py`.
+I will add projects as I develop more skills and build programs with broader functionality.
 
-## 📂 Repository Structure
+## Reviews
+
+The [Reviews folder](Reviews/README.md) contains short learning reviews written to reinforce concepts and record what I can explain and reproduce independently.
+
+- [Day 01 Review](Reviews/Day_01_Review.py)
+- [Day 02 Review](Reviews/Day_02_Review.py)
+
+## Previous Python Practice
+
+The [Elzero_Course folder](Elzero_Course/) contains exercises and projects from my earlier Python study, kept separate from the CS50P course material.
+
+## Repository Structure
 
 ```text
 CS50-day-zero-python/
-├── Elzero_Course/       # Previous Python learning and practice
-├── Reviews/             # Daily learning reviews
-├── week-00/             # CS50P Week 00 lecture practice
-├── week-01/             # Week 01 practice
-├── week-02/             # Week 02 practice
-├── week-03/             # Week 03 practice
-├── week-04/             # Week 04 practice
-├── week-05/             # Week 05 practice
-├── week-06/             # Week 06 practice
-├── week-07/             # Week 07 practice
-├── week-08/             # Week 08 practice
-├── week-09/             # Week 09 practice
+├── Elzero_Course/                 # Previous Python course practice
 ├── Problem Sets/
-│   └── Problem Set 0/   # Completed CS50P exercises
-├── Projects/
-│   └── calculator.py    # Independent practice project
+│   └── Problem Set 0/             # Five completed CS50P exercises
+├── Projects/                      # Independent Python projects
+│   └── calculator.py
+├── Reviews/                       # Daily learning reviews
+│   ├── Day_01_Review.py
+│   ├── Day_02_Review.py
+│   └── README.md
+├── week-00/                       # Current CS50P practice
+│   ├── Day_01.py
+│   ├── Day_02.py
+│   ├── Day_03.py
+│   ├── eligibility_checker.py
+│   ├── number_analyzer.py
+│   └── README.md
+├── week-01/                       # Reserved for future practice
+├── week-02/                       # Reserved for future practice
+├── week-03/                       # Reserved for future practice
+├── week-04/                       # Reserved for future practice
+├── week-05/                       # Reserved for future practice
+├── week-06/                       # Reserved for future practice
+├── week-07/                       # Reserved for future practice
+├── week-08/                       # Reserved for future practice
+├── week-09/                       # Reserved for future practice
 └── README.md
 ```
 
-## 🧠 Learning Workflow
+## Learning Workflow
 
-1. **Study** — Follow the lecture and identify the key concepts.
-2. **Recall** — Recreate examples without copying the original code.
-3. **Experiment** — Change inputs and test different cases.
-4. **Solve** — Work through exercises independently.
-5. **Review** — Analyze mistakes and revisit unclear concepts.
-6. **Build** — Apply what I have learned in small projects.
+1. **Study** the lecture and identify its main concepts.
+2. **Recall** examples without copying them.
+3. **Experiment** with different inputs and approaches.
+4. **Solve** exercises independently.
+5. **Review** mistakes and clarify weak points.
+6. **Build** small programs that apply what I have learned.
 
-## 🧰 Tools
+## Tools
 
 - Python
 - Visual Studio Code
-- Git
-- GitHub
+- Git and GitHub
 - Harvard CS50P
-
-## 🔭 Next Steps
-
-- Continue through the CS50P curriculum.
-- Strengthen functions, control flow, data structures, and problem-solving.
-- Expand existing projects as new concepts are learned.
-- Progress toward deeper software engineering and computer science foundations.
 
 ---
 
-This repository is a work in progress and reflects my learning journey. I prioritize understanding, consistency, and continuous improvement.
+This repository is a work in progress. It documents my actual learning process, with an emphasis on consistency, independent problem-solving, and strong fundamentals.
