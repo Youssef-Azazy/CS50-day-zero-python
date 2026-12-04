@@ -30,5 +30,5 @@ The exercise files are kept in the course problem-set directory:
 
 ## Personal Schedule
 
-This official course section is being studied as part of **Personal Week 01**. My personal schedule is six study days per week; the current position is **Day 04 of 06**.
+This official course section is being studied as part of **Personal Week 00**. My personal schedule is six study days per week; the current position is **Day 04 of 06**.
 
