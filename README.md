@@ -17,7 +17,7 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 | Course section | Topics | Status |
 |---|---|---|
 | Week 00 | Functions, variables, expressions, strings, and foundational practice | 🟡 In progress |
-| Week 01 | Conditionals | Not started |
+| Week 01 | Conditionals, Boolean logic, and `match` / `case` | ✅ Completed |
 | Week 02 | Loops | Not started |
 | Week 03 | Exceptions | Not started |
 | Week 04 | Libraries | Not started |
@@ -42,6 +42,22 @@ Solutions for the five exercises in CS50P Problem Set 0:
 | [Making Faces](Problem%20Sets/Problem%20Set%200/faces.py) | String replacement |
 | [Einstein](Problem%20Sets/Problem%20Set%200/einstein.py) | Arithmetic and exponentiation |
 | [Tip Calculator](Problem%20Sets/Problem%20Set%200/tip.py) | Functions, numeric conversion, and formatted output |
+
+### Problem Set 1 — Completed
+
+Solutions for the five exercises in CS50P Problem Set 1:
+
+| Exercise | Main concepts |
+|---|---|
+| [Deep Thought](Problem%20Sets/Problem%20Set%201/deep.py) | String normalization and conditional logic |
+| [Home Federal Savings Bank](Problem%20Sets/Problem%20Set%201/bank.py) | String comparison and conditional branches |
+| [File Extensions](Problem%20Sets/Problem%20Set%201/extensions.py) | String methods, `endswith()`, and conditional logic |
+| [Math Interpreter](Problem%20Sets/Problem%20Set%201/interpreter.py) | Input parsing, numeric conversion, and arithmetic operators |
+| [Meal Time](Problem%20Sets/Problem%20Set%201/meal.py) | Functions, time conversion, and chained comparisons |
+
+## Week 01 — Conditionals
+
+Completed the full Conditionals lecture, the related Shorts, and all five Problem Set 1 exercises. This section applies Boolean expressions, `if` / `elif` / `else`, comparison and logical operators, and conditional problem-solving.
 
 ## Week 00 — Practice
 
@@ -83,7 +99,8 @@ The [Elzero_Course folder](Elzero_Course/) contains exercises and projects from 
 CS50-day-zero-python/
 ├── Elzero_Course/                 # Previous Python course practice
 ├── Problem Sets/
-│   └── Problem Set 0/             # Five completed CS50P exercises
+│   ├── Problem Set 0/             # Five completed CS50P exercises
+│   └── Problem Set 1/             # Five completed CS50P exercises
 ├── Projects/                      # Independent Python projects
 │   └── calculator.py
 ├── Reviews/                       # Daily learning reviews
@@ -97,7 +114,7 @@ CS50-day-zero-python/
 │   ├── eligibility_checker.py
 │   ├── number_analyzer.py
 │   └── README.md
-├── week-01/                       # Reserved for future practice
+├── week-01/                       # Week 1 conditionals practice (if applicable)
 ├── week-02/                       # Reserved for future practice
 ├── week-03/                       # Reserved for future practice
 ├── week-04/                       # Reserved for future practice
