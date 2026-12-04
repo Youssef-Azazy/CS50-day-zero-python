@@ -31,7 +31,7 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 
 ## Personal Learning Schedule
 
-**Personal Week 01 — Day 04 of 06 (In Progress)**
+**Personal Week 00 — Day 04 of 06 (In Progress)**
 
 I follow a six-day study week. I am currently on Day 04 of my first personal study week, so the week is still in progress.
 
