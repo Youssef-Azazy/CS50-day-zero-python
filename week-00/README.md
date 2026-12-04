@@ -1,4 +1,4 @@
-# Daily Practice Log — Personal Week 01
+# Daily Practice Log — Personal Week 00
 
 **Current position: Day 04 of 06 — In Progress**
 
