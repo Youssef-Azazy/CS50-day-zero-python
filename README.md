@@ -16,8 +16,8 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 
 | Course section | Topics | Status |
 |---|---|---|
-| Week 00 | Functions, variables, expressions, strings, and foundational practice | 🟡 In progress |
-| Week 01 | Conditionals, Boolean logic, and `match` / `case` | ✅ Completed |
+| Week 00 | Functions, variables, expressions, strings, and foundational practice | In progress / review |
+| Week 01 | Conditionals, Boolean logic, and `match` / `case` | Lecture, Shorts, and Problem Set 1 exercises completed |
 | Week 02 | Loops | Not started |
 | Week 03 | Exceptions | Not started |
 | Week 04 | Libraries | Not started |
@@ -27,7 +27,15 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 | Week 08 | Object-Oriented Programming | Not started |
 | Week 09 | Et Cetera | Not started |
 
-*The progress table reflects my current roadmap. I update it as I complete each section.*
+*Course week numbers follow the official CS50P curriculum. My personal study schedule is tracked separately below.*
+
+## Personal Learning Schedule
+
+**Personal Week 01 — Day 04 of 06 (In Progress)**
+
+I follow a six-day study week. I am currently on Day 04 of my first personal study week, so the week is still in progress.
+
+During this stage, I completed the Conditionals lecture and related Shorts, and worked through the five exercises in Problem Set 1. The remaining study days are reserved for review, reinforcement, and consolidating what I have learned.
 
 ## Problem Sets
 
@@ -55,9 +63,9 @@ Solutions for the five exercises in CS50P Problem Set 1:
 | [Math Interpreter](Problem%20Sets/Problem%20Set%201/interpreter.py) | Input parsing, numeric conversion, and arithmetic operators |
 | [Meal Time](Problem%20Sets/Problem%20Set%201/meal.py) | Functions, time conversion, and chained comparisons |
 
-## Week 01 — Conditionals
+## CS50P Week 01 — Conditionals
 
-Completed the full Conditionals lecture, the related Shorts, and all five Problem Set 1 exercises. This section applies Boolean expressions, `if` / `elif` / `else`, comparison and logical operators, and conditional problem-solving.
+The full Conditionals lecture and related Shorts are completed. The five Problem Set 1 files are organized under `Problem Sets/Problem Set 1/`: `deep.py`, `bank.py`, `extensions.py`, `interpreter.py`, and `meal.py`. Topics practiced include Boolean expressions, `if` / `elif` / `else`, comparison and logical operators, and conditional problem-solving.
 
 ## Week 00 — Practice
 
@@ -106,23 +114,27 @@ CS50-day-zero-python/
 ├── Reviews/                       # Daily learning reviews
 │   ├── Day_01_Review.py
 │   ├── Day_02_Review.py
+│   ├── Day_03_Reviews/
+│   │   ├── Day_03_Review.py
+│   │   └── even.py
 │   └── README.md
 ├── week-00/                       # Current CS50P practice
 │   ├── Day_01.py
 │   ├── Day_02.py
 │   ├── Day_03.py
+│   ├── Day_04.py
 │   ├── eligibility_checker.py
 │   ├── number_analyzer.py
 │   └── README.md
-├── week-01/                       # Week 1 conditionals practice (if applicable)
-├── week-02/                       # Reserved for future practice
-├── week-03/                       # Reserved for future practice
-├── week-04/                       # Reserved for future practice
-├── week-05/                       # Reserved for future practice
-├── week-06/                       # Reserved for future practice
-├── week-07/                       # Reserved for future practice
-├── week-08/                       # Reserved for future practice
-├── week-09/                       # Reserved for future practice
+├── week-01/                       # CS50P Week 01: Conditionals notes
+├── week-02/                       # CS50P Week 02: Loops
+├── week-03/                       # CS50P Week 03: Exceptions
+├── week-04/                       # CS50P Week 04: Libraries
+├── week-05/                       # CS50P Week 05: Unit Tests
+├── week-06/                       # CS50P Week 06: File I/O
+├── week-07/                       # CS50P Week 07: Regular Expressions
+├── week-08/                       # CS50P Week 08: Object-Oriented Programming
+├── week-09/                       # CS50P Week 09: Et Cetera
 └── README.md
 ```
 
