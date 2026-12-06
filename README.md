@@ -1,24 +1,24 @@
 # CS50P — Python Learning Journey
 
-A practical repository documenting my progress in **[Harvard's CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/)**.
+A practical repository documenting my progress through **[Harvard's CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/)**.
 
-I use this repository to organize lecture practice, problem-set solutions, review notes, and small independent projects. My focus is on understanding programming fundamentals, solving problems independently, and writing clear Python code.
+I use this repository to organize lecture practice, problem-set solutions, review notes, and independent Python projects. My focus is on understanding programming fundamentals, solving problems independently, debugging carefully, and writing clear code.
 
 ## Learning Goals
 
-- Build a solid foundation in Python and programming logic.
-- Strengthen problem-solving and debugging skills.
-- Practice writing readable, maintainable code.
-- Apply concepts through exercises and small projects.
-- Prepare for further study in software engineering and AI.
+- Build a strong foundation in Python and programming logic.
+- Improve independent problem-solving and debugging skills.
+- Write readable, maintainable code.
+- Apply concepts through exercises and practical projects.
+- Build a foundation for further study in software engineering and AI.
 
-## Course Progress
+## Course Progress — Official CS50P Weeks
 
 | Course section | Topics | Status |
 |---|---|---|
-| Week 00 | Functions, variables, expressions, strings, and foundational practice | In progress / review |
-| Week 01 | Conditionals, Boolean logic, and `match` / `case` | Lecture, Shorts, and Problem Set 1 exercises completed |
-| Week 02 | Loops | Not started |
+| Week 00 | Functions, variables, expressions, and foundational Python | Lecture and Problem Set 0 completed; continued practical review |
+| Week 01 | Conditionals, Boolean logic, and `match/case` | Lecture, related Shorts, and all five Problem Set 1 exercises completed |
+| Week 02 | Loops | Not completed — lecture will be restarted and studied from the beginning |
 | Week 03 | Exceptions | Not started |
 | Week 04 | Libraries | Not started |
 | Week 05 | Unit Tests | Not started |
@@ -27,19 +27,28 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 | Week 08 | Object-Oriented Programming | Not started |
 | Week 09 | Et Cetera | Not started |
 
-*Course week numbers follow the official CS50P curriculum. My personal study schedule is tracked separately below.*
+*Official CS50P week numbers are separate from my personal six-day study schedule.*
 
-## Personal Learning Schedule
+## Personal Learning Progress — First Six Days
 
-**Personal Week 00 — Day 06 of 06 (Completed)**
+**Personal Week 00 — Day 06 of 06: Completed**
 
-I follow a six-day personal study week. I completed the first study week with practical review and independent Python projects after finishing the Conditionals lecture, related Shorts, and all five exercises in Problem Set 1.
+| Personal day | Focus | Main work |
+|---|---|---|
+| Day 01 | Python fundamentals | Practiced `print()`, `input()`, variables, basic data types, strings, comments, concatenation, and output formatting with `sep` and `end`. |
+| Day 02 | Functions and Problem Set 0 | Practiced functions, parameters, arguments, default values, string methods, `split()`, and f-strings. Completed all five Problem Set 0 exercises. |
+| Day 03 | Functions and string processing | Reinforced function-based programs and practiced `split()`, `join()`, `replace()`, numeric input, and returning multiple values. |
+| Day 04 | Conditionals and Problem Set 1 | Practiced Boolean values, comparison and logical operators, `if/elif/else`, and `match/case`. Completed all five Problem Set 1 exercises. |
+| Day 05 | Review and independent practice | Reviewed functions, parameters, arguments, return values, and input validation. Built a Student Performance Analyzer, Simple Calculator, and Quantity Price Calculator. Started Camel Case but did not complete it. |
+| Day 06 | Integrated project | Built a Student Academic Performance & Calculator System using functions, tuples, validation, grade calculations, conditional program modes, and calculator operations. |
+
+The first 35 minutes of the Loops lecture were not counted as completion. I will restart the lecture and study it properly before marking CS50P Week 02 complete.
 
 ## Problem Sets
 
 ### Problem Set 0 — Completed
 
-Solutions for the five exercises in CS50P Problem Set 0:
+Solutions for all five exercises in CS50P Problem Set 0:
 
 | Exercise | Main concepts |
 |---|---|
@@ -51,7 +60,7 @@ Solutions for the five exercises in CS50P Problem Set 0:
 
 ### Problem Set 1 — Completed
 
-Solutions for the five exercises in CS50P Problem Set 1:
+Solutions for all five exercises in CS50P Problem Set 1:
 
 | Exercise | Main concepts |
 |---|---|
@@ -63,32 +72,36 @@ Solutions for the five exercises in CS50P Problem Set 1:
 
 ## CS50P Week 01 — Conditionals
 
-The full Conditionals lecture and related Shorts are completed. The five Problem Set 1 files are organized under `Problem Sets/Problem Set 1/`: `deep.py`, `bank.py`, `extensions.py`, `interpreter.py`, and `meal.py`. Topics practiced include Boolean expressions, `if` / `elif` / `else`, comparison and logical operators, and conditional problem-solving.
+Completed the Conditionals lecture, related Shorts, and all five Problem Set 1 exercises. Topics practiced include Boolean expressions, comparison and logical operators, `if` / `elif` / `else`, `match/case`, and conditional problem-solving.
 
-## Week 00 — Practice
+## Week 00 — Daily Practice
 
-These files contain lecture exercises and independent practice completed while working through my current learning stage.
+The [week-00 folder](week-00/README.md) contains the daily Python practice files from my first personal study week. The folder name is retained as part of the repository structure; these personal day numbers do not represent official CS50P week numbers.
 
 | File | Description |
 |---|---|
-| [Day_01.py](week-00/Day_01.py) | Initial Python practice |
+| [Day_01.py](week-00/Day_01.py) | Initial Python practice: user input, variables, and formatted output |
 | [Day_02.py](week-00/Day_02.py) | Functions, parameters, string methods, and f-strings |
-| [Day_03.py](week-00/Day_03.py) | Grade calculator and score validation |
-| [number_analyzer.py](week-00/number_analyzer.py) | Finds the maximum of three numbers and classifies each as positive, negative, or zero |
-| [eligibility_checker.py](week-00/eligibility_checker.py) | Checks eligibility using Boolean values and logical operators |
-| [Day_06.py](week-00/Day_06.py) | Student Academic Performance & Calculator System: grade validation, total and average calculations, grade classification, program modes, and a basic calculator |
-| [Week 00 notes](week-00/README.md) | Notes and additional practice information |
+| [Day_03.py](week-00/Day_03.py) | Numeric input and conditional grade classification |
+| [Day_04.py](week-00/Day_04.py) | Input validation, Boolean logic, and `match/case` game recommendation |
+| [Day_05.py](week-00/Day_05.py) | Functions, multiple return values, addition, and multiplication |
+| [Day_06.py](week-00/Day_06.py) | Student Academic Performance & Calculator System |
+| [Week 00 notes](week-00/README.md) | Six-day progress log and practice notes |
 
-## Independent Projects
-
-Projects are kept separately from lecture-by-lecture practice.
+## Independent Practice and Projects
 
 | Project | Description |
 |---|---|
 | [Calculator](Projects/calculator.py) | Command-line arithmetic practice, numeric formatting, and a square function using `return` |
-| [Student Academic Performance & Calculator System](week-00/Day_06.py) | A multi-function program for student grades, reports, and basic arithmetic operations |
+| [Student Academic Performance & Calculator System](week-00/Day_06.py) | A multi-function program for student grades, validation, reports, and basic arithmetic operations |
 
-I will add projects as I develop more skills and build programs with broader functionality.
+Additional programs built during Personal Day 05:
+
+- Student Performance Analyzer
+- Simple Calculator
+- Quantity Price Calculator
+
+These were practical review exercises focused on functions, return values, and input validation.
 
 ## Reviews
 
@@ -96,6 +109,7 @@ The [Reviews folder](Reviews/README.md) contains short learning reviews written 
 
 - [Day 01 Review](Reviews/Day_01_Review.py)
 - [Day 02 Review](Reviews/Day_02_Review.py)
+- [Day 03 Review](Reviews/Day_03_Reviews/Day_03_Review.py)
 
 ## Previous Python Practice
 
@@ -118,14 +132,13 @@ CS50-day-zero-python/
 │   │   ├── Day_03_Review.py
 │   │   └── even.py
 │   └── README.md
-├── week-00/                       # Current CS50P practice
+├── week-00/                       # Personal daily Python practice
 │   ├── Day_01.py
 │   ├── Day_02.py
 │   ├── Day_03.py
 │   ├── Day_04.py
+│   ├── Day_05.py
 │   ├── Day_06.py
-│   ├── eligibility_checker.py
-│   ├── number_analyzer.py
 │   └── README.md
 ├── week-01/                       # CS50P Week 01: Conditionals notes
 ├── week-02/                       # CS50P Week 02: Loops
@@ -135,8 +148,7 @@ CS50-day-zero-python/
 ├── week-06/                       # CS50P Week 06: File I/O
 ├── week-07/                       # CS50P Week 07: Regular Expressions
 ├── week-08/                       # CS50P Week 08: Object-Oriented Programming
-├── week-09/                       # CS50P Week 09: Et Cetera
-└── README.md
+└── week-09/                       # CS50P Week 09: Et Cetera
 ```
 
 ## Learning Workflow
@@ -157,4 +169,4 @@ CS50-day-zero-python/
 
 ---
 
-This repository is a work in progress. It documents my actual learning process, with an emphasis on consistency, independent problem-solving, and strong fundamentals.
+This repository is a work in progress. It documents my actual learning process, with an emphasis on consistency, independent problem-solving, and strong programming fundamentals.
