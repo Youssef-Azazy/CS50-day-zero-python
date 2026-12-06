@@ -31,11 +31,9 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 
 ## Personal Learning Schedule
 
-**Personal Week 00 — Day 04 of 06 (In Progress)**
+**Personal Week 00 — Day 06 of 06 (Completed)**
 
-I follow a six-day study week. I am currently on Day 04 of my first personal study week, so the week is still in progress.
-
-During this stage, I completed the Conditionals lecture and related Shorts, and worked through the five exercises in Problem Set 1. The remaining study days are reserved for review, reinforcement, and consolidating what I have learned.
+I follow a six-day personal study week. I completed the first study week with practical review and independent Python projects after finishing the Conditionals lecture, related Shorts, and all five exercises in Problem Set 1.
 
 ## Problem Sets
 
@@ -78,6 +76,7 @@ These files contain lecture exercises and independent practice completed while w
 | [Day_03.py](week-00/Day_03.py) | Grade calculator and score validation |
 | [number_analyzer.py](week-00/number_analyzer.py) | Finds the maximum of three numbers and classifies each as positive, negative, or zero |
 | [eligibility_checker.py](week-00/eligibility_checker.py) | Checks eligibility using Boolean values and logical operators |
+| [Day_06.py](week-00/Day_06.py) | Student Academic Performance & Calculator System: grade validation, total and average calculations, grade classification, program modes, and a basic calculator |
 | [Week 00 notes](week-00/README.md) | Notes and additional practice information |
 
 ## Independent Projects
@@ -87,6 +86,7 @@ Projects are kept separately from lecture-by-lecture practice.
 | Project | Description |
 |---|---|
 | [Calculator](Projects/calculator.py) | Command-line arithmetic practice, numeric formatting, and a square function using `return` |
+| [Student Academic Performance & Calculator System](week-00/Day_06.py) | A multi-function program for student grades, reports, and basic arithmetic operations |
 
 I will add projects as I develop more skills and build programs with broader functionality.
 
@@ -123,6 +123,7 @@ CS50-day-zero-python/
 │   ├── Day_02.py
 │   ├── Day_03.py
 │   ├── Day_04.py
+│   ├── Day_06.py
 │   ├── eligibility_checker.py
 │   ├── number_analyzer.py
 │   └── README.md
