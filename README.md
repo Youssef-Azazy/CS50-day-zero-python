@@ -29,9 +29,9 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 
 *Official CS50P week numbers are separate from my personal six-day study schedule.*
 
-## Personal Learning Progress — First Six Days
+## Personal Learning Progress
 
-**Personal Week 00 — Day 06 of 06: Completed**
+### Personal Week 01 — Days 01–06: Completed
 
 | Personal day | Focus | Main work |
 |---|---|---|
@@ -42,7 +42,21 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 | Day 05 | Review and independent practice | Reviewed functions, parameters, arguments, return values, and input validation. Built a Student Performance Analyzer, Simple Calculator, and Quantity Price Calculator. Started Camel Case but did not complete it. |
 | Day 06 | Integrated project | Built a Student Academic Performance & Calculator System using functions, tuples, validation, grade calculations, conditional program modes, and calculator operations. |
 
-The first 35 minutes of the Loops lecture were not counted as completion. I will restart the lecture and study it properly before marking CS50P Week 02 complete.
+### Personal Week 02 — Day 01: Started (2026-12-08)
+
+Started the second personal study week with independent practice on Exercism and HackerRank.
+
+| Platform | Exercise | Concepts / progress |
+|---|---|---|
+| Exercism | [Currency Exchange](Exercism/Currency_Exchange.py) | Functions, arithmetic, exchange-rate calculations, floor division, modulo, and denomination handling. Exercism tests were previously confirmed as passed. |
+| HackerRank | [Python If-Else](HackerRank/If-Else.py) | Conditional statements, Boolean logic, comparison, and `range()`. The inclusive upper boundary was corrected in the practice solution. |
+| HackerRank | [Arithmetic Operators](HackerRank/Division.py) | Integer division (`//`) versus regular division (`/`). |
+| HackerRank | [What's Your Name?](HackerRank/What_is_Your_Name.py) | Function parameters, input, function calls, and f-strings. |
+| Exercism | [Ghost Gobble Arcade Game](Exercism/Ghost_Gobble_Arcade_Game.py) | Boolean logic using `and`, `or`, and `not`; function composition is being refined because the arguments passed to `lose()` inside `win()` need to be in the correct order. |
+
+**Day 01 summary:** Practiced five exercises across two platforms. Four solutions were reviewed as logically correct; Ghost Gobble remains under correction and should not be counted as completed until its argument order is fixed and the Exercism tests pass.
+
+*The Guido's Gorgeous Lasagna exercise was part of earlier practice and is intentionally not counted as work completed on this day.*
 
 ## Problem Sets
 
@@ -74,9 +88,9 @@ Solutions for all five exercises in CS50P Problem Set 1:
 
 Completed the Conditionals lecture, related Shorts, and all five Problem Set 1 exercises. Topics practiced include Boolean expressions, comparison and logical operators, `if` / `elif` / `else`, `match/case`, and conditional problem-solving.
 
-## Week 00 — Daily Practice
+## Week 00 — Daily Practice Archive
 
-The [week-00 folder](week-00/README.md) contains the daily Python practice files from my first personal study week. The folder name is retained as part of the repository structure; these personal day numbers do not represent official CS50P week numbers.
+The [week-00 folder](week-00/README.md) contains the daily Python practice files from my first personal study week. The folder name is retained as part of the repository structure; it does not represent the official CS50P week number.
 
 | File | Description |
 |---|---|
@@ -86,7 +100,7 @@ The [week-00 folder](week-00/README.md) contains the daily Python practice files
 | [Day_04.py](week-00/Day_04.py) | Input validation, Boolean logic, and `match/case` game recommendation |
 | [Day_05.py](week-00/Day_05.py) | Functions, multiple return values, addition, and multiplication |
 | [Day_06.py](week-00/Day_06.py) | Student Academic Performance & Calculator System |
-| [Week 00 notes](week-00/README.md) | Six-day progress log and practice notes |
+| [Week 01 archive notes](week-00/README.md) | Six-day progress log and practice notes |
 
 ## Independent Practice and Projects
 
@@ -120,19 +134,15 @@ The [Elzero_Course folder](Elzero_Course/) contains exercises and projects from 
 ```text
 CS50-day-zero-python/
 ├── Elzero_Course/                 # Previous Python course practice
+├── Exercism/                      # Independent Exercism exercises
+├── HackerRank/                    # Independent HackerRank exercises
 ├── Problem Sets/
 │   ├── Problem Set 0/             # Five completed CS50P exercises
 │   └── Problem Set 1/             # Five completed CS50P exercises
 ├── Projects/                      # Independent Python projects
 │   └── calculator.py
 ├── Reviews/                       # Daily learning reviews
-│   ├── Day_01_Review.py
-│   ├── Day_02_Review.py
-│   ├── Day_03_Reviews/
-│   │   ├── Day_03_Review.py
-│   │   └── even.py
-│   └── README.md
-├── week-00/                       # Personal daily Python practice
+├── week-00/                       # Personal Week 01 archive (six study days)
 │   ├── Day_01.py
 │   ├── Day_02.py
 │   ├── Day_03.py
@@ -140,7 +150,9 @@ CS50-day-zero-python/
 │   ├── Day_05.py
 │   ├── Day_06.py
 │   └── README.md
-├── week-01/                       # CS50P Week 01: Conditionals notes
+├── week-01/                       # CS50P Week 01 notes and Personal Week 02 Day 01
+│   ├── Day_07.py
+│   └── README.md
 ├── week-02/                       # CS50P Week 02: Loops
 ├── week-03/                       # CS50P Week 03: Exceptions
 ├── week-04/                       # CS50P Week 04: Libraries
@@ -166,6 +178,8 @@ CS50-day-zero-python/
 - Visual Studio Code
 - Git and GitHub
 - Harvard CS50P
+- Exercism
+- HackerRank
 
 ---
 
