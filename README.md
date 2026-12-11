@@ -42,21 +42,32 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 | Day 05 | Review and independent practice | Reviewed functions, parameters, arguments, return values, and input validation. Built a Student Performance Analyzer, Simple Calculator, and Quantity Price Calculator. Started Camel Case but did not complete it. |
 | Day 06 | Integrated project | Built a Student Academic Performance & Calculator System using functions, tuples, validation, grade calculations, conditional program modes, and calculator operations. |
 
-### Personal Week 02 — Day 01: Started (2026-12-08)
+### Personal Week 02 — Day 01 (2026-12-08)
 
 Started the second personal study week with independent practice on Exercism and HackerRank.
 
 | Platform | Exercise | Concepts / progress |
 |---|---|---|
-| Exercism | [Currency Exchange](Exercism/Currency_Exchange.py) | Functions, arithmetic, exchange-rate calculations, floor division, modulo, and denomination handling. Exercism tests were previously confirmed as passed. |
-| HackerRank | [Python If-Else](HackerRank/If-Else.py) | Conditional statements, Boolean logic, comparison, and `range()`. The inclusive upper boundary was corrected in the practice solution. |
+| Exercism | [Currency Exchange](Exercism/Currency_Exchange.py) | Functions, arithmetic, exchange-rate calculations, floor division, modulo, and denomination handling. Exercism tests passed. |
+| HackerRank | [Python If-Else](HackerRank/If-Else.py) | Conditional statements, Boolean logic, comparison, and `range()`. |
 | HackerRank | [Arithmetic Operators](HackerRank/Division.py) | Integer division (`//`) versus regular division (`/`). |
 | HackerRank | [What's Your Name?](HackerRank/What_is_Your_Name.py) | Function parameters, input, function calls, and f-strings. |
-| Exercism | [Ghost Gobble Arcade Game](Exercism/Ghost_Gobble_Arcade_Game.py) | Boolean logic using `and`, `or`, and `not`; function composition is being refined because the arguments passed to `lose()` inside `win()` need to be in the correct order. |
+| Exercism | [Ghost Gobble Arcade Game](Exercism/Ghost_Gobble_Arcade_Game.py) | Boolean logic using `and`, `or`, and `not`, plus function composition. The learner reports that the corrected solution passed all tests. |
 
-**Day 01 summary:** Practiced five exercises across two platforms. Four solutions were reviewed as logically correct; Ghost Gobble remains under correction and should not be counted as completed until its argument order is fixed and the Exercism tests pass.
+**Day 01 summary:** Practiced five exercises across Exercism and HackerRank. The learner reports successful completion of Ghost Gobble and Currency Exchange. Note: the currently committed Ghost Gobble file still shows the earlier reversed argument order in the `lose()` call inside `win()`; the repository copy should be synchronized with the tested solution.
 
 *The Guido's Gorgeous Lasagna exercise was part of earlier practice and is intentionally not counted as work completed on this day.*
+
+### Personal Week 02 — Day 02 (2026-12-09)
+
+Practiced two Exercism exercises and documented the solutions in the repository.
+
+| Platform | Exercise | Main concepts / progress |
+|---|---|---|
+| Exercism | [Black Jack](Exercism/Black_Jack.py) | Card-value mapping, functions, function composition, comparisons, Boolean logic, tuples, chained comparisons, and decision-making. Implemented `value_of_card()`, `higher_card()`, `value_of_ace()`, `is_blackjack()`, `can_split_pairs()`, and `can_double_down()`. |
+| Exercism | [Meltdown Mitigation](Exercism/Meltdown_Mitigation.py) | Arithmetic calculations, percentage calculations, compound Boolean conditions, conditional classification, and boundary conditions. Implemented `is_criticality_balanced()`, `reactor_efficiency()`, and `fail_safe()`. |
+
+**Day 02 review:** The Black Jack implementation was reported as passing the exercise tasks. The Meltdown Mitigation implementation is documented as practice; its `fail_safe()` range needs a boundary correction so that 90% and 110% are included in `NORMAL` (`90 <= percentage <= 110`). Do not mark this exercise fully complete until the code is corrected and its tests pass.
 
 ## Problem Sets
 
