@@ -71,9 +71,9 @@ Practiced two Exercism exercises and documented the solutions in the repository.
 
 ## Recent Practice — Personal Week 02, Days 02–03
 
-### Day 02 — Review and continued practice (2026-12-09 to 2026-12-10)
+### Day 02 — Review and continued practice (2026-12-09)
 
-Continued working with Python functions, conditional logic, and problem-solving through Exercism and HackerRank. The repository's Day 08 archive records the Black Jack exercise, while the Exercism folder also contains the Meltdown Mitigation implementation.
+Continued working with Python functions, conditional logic, and problem-solving through Exercism and HackerRank. The repository's Day 08 archive records the Black Jack exercise, while the Exercism folder also contains the Meltdown Mitigation implementation. No separate GitHub commit dated 2026-12-10 appears in the repository history, so no new upload is attributed to that date.
 
 | Platform | Exercise | Main concepts | Status |
 |---|---|---|---|
