@@ -69,6 +69,33 @@ Practiced two Exercism exercises and documented the solutions in the repository.
 
 **Day 02 review:** The Black Jack implementation was reported as passing the exercise tasks. The Meltdown Mitigation implementation is documented as practice; its `fail_safe()` range needs a boundary correction so that 90% and 110% are included in `NORMAL` (`90 <= percentage <= 110`). Do not mark this exercise fully complete until the code is corrected and its tests pass.
 
+## Recent Practice — Personal Week 02, Days 02–03
+
+### Day 02 — Review and continued practice (2026-12-09 to 2026-12-10)
+
+Continued working with Python functions, conditional logic, and problem-solving through Exercism and HackerRank. The repository's Day 08 archive records the Black Jack exercise, while the Exercism folder also contains the Meltdown Mitigation implementation.
+
+| Platform | Exercise | Main concepts | Status |
+|---|---|---|---|
+| Exercism | [Black Jack](Exercism/Black_Jack.py) | Function composition, card-value mapping, comparisons, Boolean logic, tuples, and chained comparisons | Implementation recorded; exercise was reported as passing |
+| Exercism | [Meltdown Mitigation](Exercism/Meltdown_Mitigation.py) | Arithmetic, percentages, Boolean conditions, classification, and boundary cases | In progress; `fail_safe()` boundary behavior still needs correction and tests |
+
+### Day 03 — Strings and slicing (2026-12-11)
+
+Focused on string processing and practicing methods that operate on immutable strings.
+
+| Platform | Exercise | Main concepts | Status |
+|---|---|---|---|
+| Exercism | [Little Sister's Essay](Exercism/Little_Sister's_Essay.py) | `title()`, `endswith()`, `strip()`, and `replace()` | Four functions implemented; test result not confirmed |
+| HackerRank | [Mutations](HackerRank/Mutations.py) | String slicing, concatenation, and rebuilding a string | Solution implemented and reviewed; acceptance not confirmed |
+| HackerRank | [String Split and Join](HackerRank/String_%20Split_and_Join.py) | `split()` and `join()` | Solution recorded; acceptance not confirmed |
+| HackerRank | [Swap Case](HackerRank/sWAP_cASE.py) | `swapcase()` | Solution recorded; acceptance not confirmed |
+| Personal practice | [Day 09](week-01/Day_09.py) | Reimplemented string mutation using slicing | Added to the repository |
+
+**Learning notes:** Practiced how strings can be transformed using built-in methods and how slicing can construct a new string without modifying the original. Also reviewed the difference between writing a solution and confirming that all platform tests pass.
+
+**Deferred until studying loops:** Exercism's *Make Word Groups* and HackerRank's *Capitalize!* were intentionally postponed. The next CS50P topic is loops; these exercises will be revisited after studying iteration rather than using concepts ahead of the course.
+
 ## Problem Sets
 
 ### Problem Set 0 — Completed
