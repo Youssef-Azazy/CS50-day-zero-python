@@ -50,6 +50,31 @@ Started the second personal study week with five independent practice exercises 
 
 The [`Day_07.py`](Day_07.py) practice file contains the Currency Exchange exercise. The separate `Exercism/` and `HackerRank/` folders keep platform exercises organized by source.
 
+
+## Personal Week 02 — Day 02 (2026-12-09)
+
+Continued independent problem-solving with the Exercism Black Jack exercise and reviewed the Meltdown Mitigation implementation.
+
+| Platform | Exercise | Main concepts | Status |
+|---|---|---|---|
+| Exercism | [Black Jack](../Exercism/Black_Jack.py) | Function composition, card values, comparisons, Boolean logic, tuples, and chained comparisons | Reported as passing |
+| Exercism | [Meltdown Mitigation](../Exercism/Meltdown_Mitigation.py) | Percentage calculations, compound conditions, classification, and boundary testing | Still requires a boundary correction in `fail_safe()` and a passing test run |
+
+## Personal Week 02 — Day 03 (2026-12-11)
+
+Focused on string methods and slicing across Exercism and HackerRank.
+
+| Platform | Exercise | Concepts practiced | Status |
+|---|---|---|---|
+| Exercism | [Little Sister's Essay](../Exercism/Little_Sister's_Essay.py) | `title()`, `endswith()`, `strip()`, and `replace()` | Four functions implemented; tests not confirmed |
+| HackerRank | [Mutations](../HackerRank/Mutations.py) | String slicing and concatenation | Solution reviewed; acceptance not confirmed |
+| HackerRank | [String Split and Join](../HackerRank/String_%20Split_and_Join.py) | `split()` and `join()` | Solution recorded; acceptance not confirmed |
+| HackerRank | [Swap Case](../HackerRank/sWAP_cASE.py) | `swapcase()` | Solution recorded; acceptance not confirmed |
+
+The [Day 09 practice file](Day_09.py) contains the slicing-based implementation of `mutate_string()`.
+
+**Deferred exercises:** *Make Word Groups* and *Capitalize!* are postponed until after studying loops in CS50P. This keeps practice aligned with the concepts already covered in the course.
+
 ## Learning Workflow
 
 Study the concept, close the lesson, reproduce the code independently, test different inputs, review mistakes, and record what I learned.
