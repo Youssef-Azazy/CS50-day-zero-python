@@ -18,7 +18,7 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 |---|---|---|
 | Week 00 | Functions, variables, expressions, and foundational Python | Lecture and Problem Set 0 completed; continued practical review |
 | Week 01 | Conditionals, Boolean logic, and `match/case` | Lecture, related Shorts, and all five Problem Set 1 exercises completed |
-| Week 02 | Loops | Not completed — lecture will be restarted and studied from the beginning |
+| Week 02 | Loops | In progress — started the lecture and practiced `while`, `for`, `range()`, `break`, and accumulator logic; Problem Set 2 is underway |
 | Week 03 | Exceptions | Not started |
 | Week 04 | Libraries | Not started |
 | Week 05 | Unit Tests | Not started |
@@ -95,6 +95,20 @@ Focused on string processing and practicing methods that operate on immutable st
 **Learning notes:** Practiced how strings can be transformed using built-in methods and how slicing can construct a new string without modifying the original. Also reviewed the difference between writing a solution and confirming that all platform tests pass.
 
 **Deferred until studying loops:** Exercism's *Make Word Groups* and HackerRank's *Capitalize!* were intentionally postponed. The next CS50P topic is loops; these exercises will be revisited after studying iteration rather than using concepts ahead of the course.
+
+### Day 04 — Loops (2026-12-12)
+
+Started the CS50P Loops lecture and watched approximately 40 minutes. Practiced loop control flow through the lecture examples, independent exercises, and the first Problem Set 2 tasks.
+
+| Work | Concepts / implementation | Status |
+|---|---|---|
+| CS50P lecture — Loops | Revisited iteration and loop control flow | In progress; approximately 40 minutes watched |
+| [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | Iterating through a string, checking uppercase characters with `isupper()`, and converting camelCase boundaries to snake_case | CS50 check results reported as passed for the tested inputs |
+| [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | `while` loop, input conversion, accepted coin values, updating the remaining amount, and calculating change | Learner reports successful completion |
+| [Day 10 review](week-01/Day_10.py) | `while True`, `break`, positive-number validation, `for`, and `range()` | Independent practice recorded; not a CS50P submission |
+| Additional loop practice | Printed a sequence from 1 to n and used an accumulator with `total += number` | Implemented and reviewed; formal test result not recorded |
+
+**Problem Set 2 status:** Work has started, but the problem set is not yet complete. Only the two listed exercise files are currently committed in the Problem Set 2 folder. Continue with the remaining course exercises and verify each submission separately before marking the set complete.
 
 ## Problem Sets
 
