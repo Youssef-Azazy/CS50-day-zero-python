@@ -26,7 +26,7 @@
 |---|---|---|
 | Camel Case | [camel.py](../Problem%20Sets/Problem%20Set%202/camel.py) | CS50 checks reported as passed |
 | Coke Machine | [coke.py](../Problem%20Sets/Problem%20Set%202/coke.py) | Successful completion reported |
-| Remove Vowels / Just setting up my twttr | [Day_07.py](../Problem%20Sets/Problem%20Set%202/Day_07.py) | In progress; latest committed version is not the final solution |
+| Just setting up my twttr (Remove Vowels) | [Day_07.py](../Problem%20Sets/Problem%20Set%202/twttr.py) | In progress; latest committed version is not the final solution |
 
 **Overall status:** Problem Set 2 is still in progress. Do not mark it complete until all remaining exercises are implemented and checked.
 
