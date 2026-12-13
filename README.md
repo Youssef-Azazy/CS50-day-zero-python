@@ -1,24 +1,32 @@
-# CS50P — Python Learning Journey
+# Python Learning Journey
 
-A practical repository documenting my progress through **[Harvard's CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/)**.
+A hands-on repository documenting my progress through [Harvard's CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/), alongside independent practice on Exercism and HackerRank.
 
-I use this repository to organize lecture practice, problem-set solutions, review notes, and independent Python projects. My focus is on understanding programming fundamentals, solving problems independently, debugging carefully, and writing clear code.
+My focus is on understanding programming fundamentals, solving problems independently, debugging, testing, and documenting real progress.
 
-## Learning Goals
+## Current Snapshot
 
-- Build a strong foundation in Python and programming logic.
-- Improve independent problem-solving and debugging skills.
-- Write readable, maintainable code.
-- Apply concepts through exercises and practical projects.
-- Build a foundation for further study in software engineering and AI.
+**Last updated:** December 13, 2026  
+**Environment:** Python 3.13 · Visual Studio Code · Git · GitHub
 
-## Course Progress — Official CS50P Weeks
+| Area | Status |
+|---|---|
+| CS50P Problem Set 0 | Completed |
+| CS50P Problem Set 1 | Completed |
+| CS50P Problem Set 2 — Loops | In progress |
+| Exercism | Ongoing practice |
+| HackerRank | Ongoing practice |
+| Independent Python projects | Several small programs and integrated exercises |
 
-| Course section | Topics | Status |
+Status is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
+
+## CS50P Course Progress
+
+| Official week | Topic | Status |
 |---|---|---|
-| Week 00 | Functions, variables, expressions, and foundational Python | Lecture and Problem Set 0 completed; continued practical review |
-| Week 01 | Conditionals, Boolean logic, and `match/case` | Lecture, related Shorts, and all five Problem Set 1 exercises completed |
-| Week 02 | Loops | In progress — started the lecture and practiced `while`, `for`, `range()`, `break`, and accumulator logic; Problem Set 2 is underway |
+| Week 00 | Functions and Variables | Completed |
+| Week 01 | Conditionals | Completed |
+| Week 02 | Loops | In progress |
 | Week 03 | Exceptions | Not started |
 | Week 04 | Libraries | Not started |
 | Week 05 | Unit Tests | Not started |
@@ -27,94 +35,11 @@ I use this repository to organize lecture practice, problem-set solutions, revie
 | Week 08 | Object-Oriented Programming | Not started |
 | Week 09 | Et Cetera | Not started |
 
-*Official CS50P week numbers are separate from my personal six-day study schedule.*
-
-## Personal Learning Progress
-
-### Personal Week 01 — Days 01–06: Completed
-
-| Personal day | Focus | Main work |
-|---|---|---|
-| Day 01 | Python fundamentals | Practiced `print()`, `input()`, variables, basic data types, strings, comments, concatenation, and output formatting with `sep` and `end`. |
-| Day 02 | Functions and Problem Set 0 | Practiced functions, parameters, arguments, default values, string methods, `split()`, and f-strings. Completed all five Problem Set 0 exercises. |
-| Day 03 | Functions and string processing | Reinforced function-based programs and practiced `split()`, `join()`, `replace()`, numeric input, and returning multiple values. |
-| Day 04 | Conditionals and Problem Set 1 | Practiced Boolean values, comparison and logical operators, `if/elif/else`, and `match/case`. Completed all five Problem Set 1 exercises. |
-| Day 05 | Review and independent practice | Reviewed functions, parameters, arguments, return values, and input validation. Built a Student Performance Analyzer, Simple Calculator, and Quantity Price Calculator. Started Camel Case but did not complete it. |
-| Day 06 | Integrated project | Built a Student Academic Performance & Calculator System using functions, tuples, validation, grade calculations, conditional program modes, and calculator operations. |
-
-### Personal Week 02 — Day 01 (2026-12-08)
-
-Started the second personal study week with independent practice on Exercism and HackerRank.
-
-| Platform | Exercise | Concepts / progress |
-|---|---|---|
-| Exercism | [Currency Exchange](Exercism/Currency_Exchange.py) | Functions, arithmetic, exchange-rate calculations, floor division, modulo, and denomination handling. Exercism tests passed. |
-| HackerRank | [Python If-Else](HackerRank/If-Else.py) | Conditional statements, Boolean logic, comparison, and `range()`. |
-| HackerRank | [Arithmetic Operators](HackerRank/Division.py) | Integer division (`//`) versus regular division (`/`). |
-| HackerRank | [What's Your Name?](HackerRank/What_is_Your_Name.py) | Function parameters, input, function calls, and f-strings. |
-| Exercism | [Ghost Gobble Arcade Game](Exercism/Ghost_Gobble_Arcade_Game.py) | Boolean logic using `and`, `or`, and `not`, plus function composition. The learner reports that the corrected solution passed all tests. |
-
-**Day 01 summary:** Practiced five exercises across Exercism and HackerRank. The learner reports successful completion of Ghost Gobble and Currency Exchange. Note: the currently committed Ghost Gobble file still shows the earlier reversed argument order in the `lose()` call inside `win()`; the repository copy should be synchronized with the tested solution.
-
-*The Guido's Gorgeous Lasagna exercise was part of earlier practice and is intentionally not counted as work completed on this day.*
-
-### Personal Week 02 — Day 02 (2026-12-09)
-
-Practiced two Exercism exercises and documented the solutions in the repository.
-
-| Platform | Exercise | Main concepts / progress |
-|---|---|---|
-| Exercism | [Black Jack](Exercism/Black_Jack.py) | Card-value mapping, functions, function composition, comparisons, Boolean logic, tuples, chained comparisons, and decision-making. Implemented `value_of_card()`, `higher_card()`, `value_of_ace()`, `is_blackjack()`, `can_split_pairs()`, and `can_double_down()`. |
-| Exercism | [Meltdown Mitigation](Exercism/Meltdown_Mitigation.py) | Arithmetic calculations, percentage calculations, compound Boolean conditions, conditional classification, and boundary conditions. Implemented `is_criticality_balanced()`, `reactor_efficiency()`, and `fail_safe()`. |
-
-**Day 02 review:** The Black Jack implementation was reported as passing the exercise tasks. The Meltdown Mitigation implementation is documented as practice; its `fail_safe()` range needs a boundary correction so that 90% and 110% are included in `NORMAL` (`90 <= percentage <= 110`). Do not mark this exercise fully complete until the code is corrected and its tests pass.
-
-## Recent Practice — Personal Week 02, Days 02–03
-
-### Day 02 — Review and continued practice (2026-12-09)
-
-Continued working with Python functions, conditional logic, and problem-solving through Exercism and HackerRank. The repository's Day 08 archive records the Black Jack exercise, while the Exercism folder also contains the Meltdown Mitigation implementation. No separate GitHub commit dated 2026-12-10 appears in the repository history, so no new upload is attributed to that date.
-
-| Platform | Exercise | Main concepts | Status |
-|---|---|---|---|
-| Exercism | [Black Jack](Exercism/Black_Jack.py) | Function composition, card-value mapping, comparisons, Boolean logic, tuples, and chained comparisons | Implementation recorded; exercise was reported as passing |
-| Exercism | [Meltdown Mitigation](Exercism/Meltdown_Mitigation.py) | Arithmetic, percentages, Boolean conditions, classification, and boundary cases | In progress; `fail_safe()` boundary behavior still needs correction and tests |
-
-### Day 03 — Strings and slicing (2026-12-11)
-
-Focused on string processing and practicing methods that operate on immutable strings.
-
-| Platform | Exercise | Main concepts | Status |
-|---|---|---|---|
-| Exercism | [Little Sister's Essay](Exercism/Little_Sister's_Essay.py) | `title()`, `endswith()`, `strip()`, and `replace()` | Four functions implemented; test result not confirmed |
-| HackerRank | [Mutations](HackerRank/Mutations.py) | String slicing, concatenation, and rebuilding a string | Solution implemented and reviewed; acceptance not confirmed |
-| HackerRank | [String Split and Join](HackerRank/String_%20Split_and_Join.py) | `split()` and `join()` | Solution recorded; acceptance not confirmed |
-| HackerRank | [Swap Case](HackerRank/sWAP_cASE.py) | `swapcase()` | Solution recorded; acceptance not confirmed |
-| Personal practice | [Day 09](week-01/Day_09.py) | Reimplemented string mutation using slicing | Added to the repository |
-
-**Learning notes:** Practiced how strings can be transformed using built-in methods and how slicing can construct a new string without modifying the original. Also reviewed the difference between writing a solution and confirming that all platform tests pass.
-
-**Deferred until studying loops:** Exercism's *Make Word Groups* and HackerRank's *Capitalize!* were intentionally postponed. The next CS50P topic is loops; these exercises will be revisited after studying iteration rather than using concepts ahead of the course.
-
-### Day 04 — Loops (2026-12-12)
-
-Started the CS50P Loops lecture and watched approximately 40 minutes. Practiced loop control flow through the lecture examples, independent exercises, and the first Problem Set 2 tasks.
-
-| Work | Concepts / implementation | Status |
-|---|---|---|
-| CS50P lecture — Loops | Revisited iteration and loop control flow | In progress; approximately 40 minutes watched |
-| [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | Iterating through a string, checking uppercase characters with `isupper()`, and converting camelCase boundaries to snake_case | CS50 check results reported as passed for the tested inputs |
-| [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | `while` loop, input conversion, accepted coin values, updating the remaining amount, and calculating change | Learner reports successful completion |
-| [Day 10 review](week-01/Day_10.py) | `while True`, `break`, positive-number validation, `for`, and `range()` | Independent practice recorded; not a CS50P submission |
-| Additional loop practice | Printed a sequence from 1 to n and used an accumulator with `total += number` | Implemented and reviewed; formal test result not recorded |
-
-**Problem Set 2 status:** Work has started, but the problem set is not yet complete. Only the two listed exercise files are currently committed in the Problem Set 2 folder. Continue with the remaining course exercises and verify each submission separately before marking the set complete.
-
 ## Problem Sets
 
-### Problem Set 0 — Completed
+### Problem Set 0 — Functions and Variables
 
-Solutions for all five exercises in CS50P Problem Set 0:
+**Status: Completed**
 
 | Exercise | Main concepts |
 |---|---|
@@ -124,115 +49,199 @@ Solutions for all five exercises in CS50P Problem Set 0:
 | [Einstein](Problem%20Sets/Problem%20Set%200/einstein.py) | Arithmetic and exponentiation |
 | [Tip Calculator](Problem%20Sets/Problem%20Set%200/tip.py) | Functions, numeric conversion, and formatted output |
 
-### Problem Set 1 — Completed
+### Problem Set 1 — Conditionals
 
-Solutions for all five exercises in CS50P Problem Set 1:
+**Status: Completed**
 
 | Exercise | Main concepts |
 |---|---|
 | [Deep Thought](Problem%20Sets/Problem%20Set%201/deep.py) | String normalization and conditional logic |
 | [Home Federal Savings Bank](Problem%20Sets/Problem%20Set%201/bank.py) | String comparison and conditional branches |
-| [File Extensions](Problem%20Sets/Problem%20Set%201/extensions.py) | String methods, `endswith()`, and conditional logic |
-| [Math Interpreter](Problem%20Sets/Problem%20Set%201/interpreter.py) | Input parsing, numeric conversion, and arithmetic operators |
-| [Meal Time](Problem%20Sets/Problem%20Set%201/meal.py) | Functions, time conversion, and chained comparisons |
+| [File Extensions](Problem%20Sets/Problem%20Set%201/extensions.py) | String methods, endswith, and conditions |
+| [Math Interpreter](Problem%20Sets/Problem%20Set%201/interpreter.py) | Input parsing, type conversion, and arithmetic |
+| [Meal Time](Problem%20Sets/Problem%20Set%201/meal.py) | Functions, time conversion, and comparisons |
 
-## CS50P Week 01 — Conditionals
+### Problem Set 2 — Loops
 
-Completed the Conditionals lecture, related Shorts, and all five Problem Set 1 exercises. Topics practiced include Boolean expressions, comparison and logical operators, `if` / `elif` / `else`, `match/case`, and conditional problem-solving.
+**Status: In progress**
 
-## Week 00 — Daily Practice Archive
+| Exercise / file | Concepts | Current status |
+|---|---|---|
+| [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | String iteration, isupper, lower, and camelCase-to-snake_case conversion | CS50 checks reported as passed |
+| [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | while loops, input validation, accepted coin values, arithmetic, and change calculation | Successful completion reported |
+| [Remove Vowels / Just setting up my twttr](Problem%20Sets/Problem%20Set%202/Day_07.py) | String iteration, in / not in, character filtering, and building a new string | In progress; latest committed version is still being developed |
 
-The [week-00 folder](week-00/README.md) contains the daily Python practice files from my first personal study week. The folder name is retained as part of the repository structure; it does not represent the official CS50P week number.
+The remaining Problem Set 2 exercises have not been recorded as completed. The problem set will remain in progress until the remaining exercises are implemented and checked.
 
-| File | Description |
+## Personal Learning Timeline
+
+Personal study-day labels are separate from official CS50P week numbers.
+
+### Personal Week 01 — Python Foundations (Days 01–06)
+
+**Completed**
+
+| Day | Focus | Work and concepts |
+|---|---|---|
+| Day 01 | Python basics | print, input, variables, basic data types, strings, comments, concatenation, sep, and end |
+| Day 02 | Functions | def, parameters, arguments, function calls, return, default parameters, string methods, split, and f-strings |
+| Day 03 | String processing | split, join, replace, numeric input, type conversion, and returning values |
+| Day 04 | Conditionals | Boolean values, comparison and logical operators, if / elif / else, and match/case |
+| Day 05 | Review and practice | Input validation, function review, Student Performance Analyzer, Simple Calculator, and Quantity Price Calculator |
+| Day 06 | Integrated project | Student Academic Performance & Calculator System using functions, tuples, validation, grade calculations, program modes, and arithmetic operations |
+
+### Personal Week 02 — Independent Practice and Loops
+
+#### December 8, 2026 — Exercism and HackerRank
+
+| Platform | Exercise | Concepts / status |
+|---|---|---|
+| Exercism | [Currency Exchange](Exercism/Currency_Exchange.py) | Functions, arithmetic, exchange-rate calculations, floor division, modulo, and denominations. Tests reported as passed. |
+| Exercism | Ghost Gobble Arcade Game | Boolean logic (and, or, not) and function composition. Tests reported as passed. |
+| HackerRank | Python If-Else | Conditional statements and Boolean logic. Completed. |
+| HackerRank | Arithmetic Operators / Division | Integer division and regular division. Completed. |
+| HackerRank | What's Your Name? | Function parameters, input, and f-strings. Completed. |
+
+#### December 9, 2026 — Functions and Decision Logic
+
+| Platform | Exercise | Concepts / status |
+|---|---|---|
+| Exercism | [Black Jack](Exercism/Black_Jack.py) | Card-value mapping, function composition, comparisons, Boolean logic, tuples, and chained comparisons. Tests reported as passed. |
+| Exercism | [Meltdown Mitigation](Exercism/Meltdown_Mitigation.py) | Arithmetic, percentages, compound Boolean conditions, classification, and boundary cases. Further correction and testing required, especially inclusive NORMAL boundaries. |
+
+#### December 10, 2026 — University Electronics Work
+
+Focused on the Smart Water Tank Controller assignment and digital-circuit simulation using Tinkercad. This day is recorded as electronics work, not Python progress.
+
+#### December 11, 2026 — Strings and Slicing
+
+| Platform | Exercise / file | Concepts / status |
+|---|---|---|
+| Exercism | [Little Sister's Essay](Exercism/Little_Sister's_Essay.py) | title, endswith, strip, and replace. Functions implemented; tests not confirmed. |
+| HackerRank | [Mutations](HackerRank/Mutations.py) | String slicing, concatenation, and rebuilding strings. Acceptance not confirmed. |
+| HackerRank | [String Split and Join](HackerRank/String_%20Split_and_Join.py) | split and join. Acceptance not confirmed. |
+| HackerRank | [Swap Case](HackerRank/sWAP_cASE.py) | swapcase. Acceptance not confirmed. |
+| Personal practice | [Day 09](week-01/Day_09.py) | String mutation using slicing and string immutability. |
+
+**Deferred for later practice:** Exercism's Make Word Groups and HackerRank's Capitalize! were postponed until loops and iteration had been studied.
+
+#### December 12, 2026 — Loops and Problem Set 2
+
+Started the CS50P Loops lecture and watched approximately 40 minutes.
+
+| Work | Concepts / status |
 |---|---|
-| [Day_01.py](week-00/Day_01.py) | Initial Python practice: user input, variables, and formatted output |
-| [Day_02.py](week-00/Day_02.py) | Functions, parameters, string methods, and f-strings |
-| [Day_03.py](week-00/Day_03.py) | Numeric input and conditional grade classification |
-| [Day_04.py](week-00/Day_04.py) | Input validation, Boolean logic, and `match/case` game recommendation |
-| [Day_05.py](week-00/Day_05.py) | Functions, multiple return values, addition, and multiplication |
-| [Day_06.py](week-00/Day_06.py) | Student Academic Performance & Calculator System |
-| [Week 01 archive notes](week-00/README.md) | Six-day progress log and practice notes |
+| while loops | Condition-based repetition and updating a remaining amount |
+| for loops | Fixed-count repetition |
+| range | Generating numeric sequences, including ranges from 1 to n |
+| while True and break | Positive-number input validation |
+| Accumulator pattern | Initializing total = 0 and updating it with total += number |
+| [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | CS50 checks reported as passed |
+| [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | Successful completion reported |
+| [Day 10 practice](week-01/Day_10.py) | Positive input validation and repeated output using for / range |
 
-## Independent Practice and Projects
+#### December 13, 2026 — Iteration, Data Structures, and String Processing
+
+| Work / file | Concepts practiced | Status |
+|---|---|---|
+| [Student rectangle exercise](week-01/Day_11.py) | Lists of dictionaries, dictionary-key access, None, nested loops, row/column logic, f-strings, and ljust | Implemented and reviewed |
+| [Little Sister's Vocabulary](Exercism/Little_Sister's_vocanulary.py) | Prefix construction, iteration, string accumulation with +=, suffix handling, endswith, split, and indexing | Functions implemented; Exercism tests not confirmed |
+| [Remove Vowels](Problem%20Sets/Problem%20Set%202/Day_07.py) | String iteration, in / not in, filtering characters, and constructing a new string | In progress; latest committed version is not yet the final solution |
+| String-method review | isalpha, isdigit, isalnum, startswith, and endswith | Studied and practiced |
+
+The student-rectangle exercise applies a list of dictionaries to formatted console output. The Remove Vowels exercise is being refined to build a new string containing non-vowel characters; it is not documented as completed.
+
+## Exercism Progress
+
+| Exercise | Current status |
+|---|---|
+| Guido's Gorgeous Lasagna | Completed |
+| Currency Exchange | Tests reported as passed |
+| Ghost Gobble Arcade Game | Tests reported as passed |
+| Black Jack | Tests reported as passed |
+| Meltdown Mitigation | Requires correction and further testing |
+| Little Sister's Essay | Functions implemented; tests not confirmed |
+| Little Sister's Vocabulary | Functions implemented; tests not confirmed |
+| Make Word Groups | Practiced during loop study; platform submission / test result not confirmed |
+
+## HackerRank Progress
+
+| Exercise | Current status |
+|---|---|
+| Say "Hello, World!" With Python | Practiced |
+| Python If-Else | Completed |
+| Arithmetic Operators | Completed |
+| What's Your Name? | Completed |
+| Python Division | Completed |
+| sWAP cASE | Implemented; acceptance not confirmed |
+| String Split and Join | Implemented; acceptance not confirmed |
+| Mutations | Implemented; acceptance not confirmed |
+| Capitalize! | Deferred until suitable iteration practice |
+
+## Independent Projects
 
 | Project | Description |
 |---|---|
-| [Calculator](Projects/calculator.py) | Command-line arithmetic practice, numeric formatting, and a square function using `return` |
-| [Student Academic Performance & Calculator System](week-00/Day_06.py) | A multi-function program for student grades, validation, reports, and basic arithmetic operations |
+| [Student Academic Performance & Calculator System](week-00/Day_06.py) | Multi-function program for student grades, validation, reports, and basic arithmetic |
+| [Calculator](Projects/calculator.py) | Command-line arithmetic practice and numeric formatting |
+| Student Performance Analyzer | Student performance calculations |
+| Simple Calculator | Basic arithmetic operations |
+| Quantity Price Calculator | Quantity-based price calculations |
 
-Additional programs built during Personal Day 05:
+## Skills Practiced
 
-- Student Performance Analyzer
-- Simple Calculator
-- Quantity Price Calculator
-
-These were practical review exercises focused on functions, return values, and input validation.
-
-## Reviews
-
-The [Reviews folder](Reviews/README.md) contains short learning reviews written to reinforce concepts and record what I can explain and reproduce independently.
-
-- [Day 01 Review](Reviews/Day_01_Review.py)
-- [Day 02 Review](Reviews/Day_02_Review.py)
-- [Day 03 Review](Reviews/Day_03_Reviews/Day_03_Review.py)
-
-## Previous Python Practice
-
-The [Elzero_Course folder](Elzero_Course/) contains exercises and projects from my earlier Python study, kept separate from the CS50P course material.
+| Category | Concepts |
+|---|---|
+| Python fundamentals | Variables, data types, input, output, expressions |
+| Functions | Parameters, arguments, return values, function composition |
+| Conditional logic | if, elif, else, match/case |
+| Boolean logic | and, or, not, comparisons |
+| Strings | Methods, slicing, formatting, immutability, membership tests |
+| String properties | isalpha, isdigit, isalnum, startswith, endswith |
+| Iteration | for, while, range, string iteration |
+| Loop control | break, while True, accumulator pattern |
+| Data structures | Lists, dictionaries, tuples, lists of dictionaries |
+| Nested iteration | Nested loops, row and column logic |
+| Problem-solving | Input validation, debugging, boundary conditions, testing |
 
 ## Repository Structure
 
-```text
-CS50-day-zero-python/
-├── Elzero_Course/                 # Previous Python course practice
-├── Exercism/                      # Independent Exercism exercises
-├── HackerRank/                    # Independent HackerRank exercises
-├── Problem Sets/
-│   ├── Problem Set 0/             # Five completed CS50P exercises
-│   └── Problem Set 1/             # Five completed CS50P exercises
-├── Projects/                      # Independent Python projects
-│   └── calculator.py
-├── Reviews/                       # Daily learning reviews
-├── week-00/                       # Personal Week 01 archive (six study days)
-│   ├── Day_01.py
-│   ├── Day_02.py
-│   ├── Day_03.py
-│   ├── Day_04.py
-│   ├── Day_05.py
-│   ├── Day_06.py
-│   └── README.md
-├── week-01/                       # CS50P Week 01 notes and Personal Week 02 Day 01
-│   ├── Day_07.py
-│   └── README.md
-├── week-02/                       # CS50P Week 02: Loops
-├── week-03/                       # CS50P Week 03: Exceptions
-├── week-04/                       # CS50P Week 04: Libraries
-├── week-05/                       # CS50P Week 05: Unit Tests
-├── week-06/                       # CS50P Week 06: File I/O
-├── week-07/                       # CS50P Week 07: Regular Expressions
-├── week-08/                       # CS50P Week 08: Object-Oriented Programming
-└── week-09/                       # CS50P Week 09: Et Cetera
-```
+- Problem Sets/ — CS50P problem-set solutions, organized by official problem-set week.
+- Exercism/ — Independent Exercism exercises.
+- HackerRank/ — Independent HackerRank practice.
+- Projects/ — Small independent Python projects.
+- Reviews/ — Learning reviews and revision notes.
+- week-00/ — Personal Week 01 archive and its six study days.
+- week-01/ — Personal practice files and review work.
+- week-02/ — CS50P Loops lecture notes and progress.
+- week-03/ to week-09/ — Folders reserved for later CS50P topics.
+- Elzero_Course/ — Earlier Python learning material, kept separate from CS50P.
 
 ## Learning Workflow
 
-1. **Study** the lecture and identify its main concepts.
-2. **Recall** examples without copying them.
-3. **Experiment** with different inputs and approaches.
-4. **Solve** exercises independently.
-5. **Review** mistakes and clarify weak points.
-6. **Build** small programs that apply what I have learned.
+1. Study a concept through CS50P.
+2. Reproduce examples independently.
+3. Experiment with different inputs and approaches.
+4. Solve related exercises on Exercism and HackerRank.
+5. Test normal cases and edge cases.
+6. Debug mistakes and understand their causes.
+7. Commit the work to GitHub.
+8. Update this documentation without overstating completion.
 
-## Tools
+**Core principle:** Understanding, independent problem-solving, and verified progress take priority over the number of exercises completed.
 
-- Python
+## Tools and Resources
+
+- [CS50P — Harvard](https://cs50.harvard.edu/python/)
+- [Python Documentation](https://docs.python.org/3/)
+- [Exercism](https://exercism.org/)
+- [HackerRank](https://www.hackerrank.com/)
+- Python 3.13
 - Visual Studio Code
 - Git and GitHub
-- Harvard CS50P
-- Exercism
-- HackerRank
 
----
+## Repository
 
-This repository is a work in progress. It documents my actual learning process, with an emphasis on consistency, independent problem-solving, and strong programming fundamentals.
+[**Youssef-Azazy / CS50-day-zero-python**](https://github.com/Youssef-Azazy/CS50-day-zero-python)
+
+This repository is a work in progress and reflects the learning process as it happens. Exercise status is recorded carefully: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
