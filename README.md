@@ -6,7 +6,7 @@ My focus is on understanding programming fundamentals, solving problems independ
 
 ## Current Snapshot
 
-**Last updated:** December 13, 2026  
+**Last updated:** December 14, 2026  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub
 
 | Area | Status |
@@ -14,11 +14,12 @@ My focus is on understanding programming fundamentals, solving problems independ
 | CS50P Problem Set 0 | Completed |
 | CS50P Problem Set 1 | Completed |
 | CS50P Problem Set 2 — Loops | In progress |
+| CS50P Dictionaries Shorts | First two Shorts completed |
 | Exercism | Ongoing practice |
 | HackerRank | Ongoing practice |
 | Independent Python projects | Several small programs and integrated exercises |
 
-Status is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
+Progress is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
 
 ## CS50P Course Progress
 
@@ -34,6 +35,15 @@ Status is recorded conservatively: implemented does not automatically mean teste
 | Week 07 | Regular Expressions | Not started |
 | Week 08 | Object-Oriented Programming | Not started |
 | Week 09 | Et Cetera | Not started |
+
+### Shorts and lecture progress
+
+- [x] Started the Loops lecture.
+- [x] Watched the first two Dictionaries Shorts:
+  - Dictionaries
+  - Dictionary Methods
+- [ ] Complete the remaining Loops lecture material and review.
+- [ ] Continue the Dictionaries material and practice.
 
 ## Problem Sets
 
@@ -69,9 +79,10 @@ Status is recorded conservatively: implemented does not automatically mean teste
 |---|---|---|
 | [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | String iteration, isupper, lower, and camelCase-to-snake_case conversion | CS50 checks reported as passed |
 | [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | while loops, input validation, accepted coin values, arithmetic, and change calculation | Successful completion reported |
-| [Just setting up my twttr (Remove Vowels)](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, in / not in, character filtering, and building a new string | In progress; latest committed version is still being developed |
+| [Just setting up my twttr (Remove Vowels)](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, in / not in, character filtering, and building a new string | In progress; final acceptance not confirmed |
+| [Vanity Plates](Problem%20Sets/Problem%20Set%202/plates.py) | String length, isalpha, isdigit, slicing, indexing, and validation rules | Implemented; CS50 check not confirmed |
 
-The remaining Problem Set 2 exercises have not been recorded as completed. The problem set will remain in progress until the remaining exercises are implemented and checked.
+The remaining Problem Set 2 exercises have not been recorded as completed. The problem set will remain in progress until all exercises are implemented and checked.
 
 ## Personal Learning Timeline
 
@@ -106,7 +117,7 @@ Personal study-day labels are separate from official CS50P week numbers.
 
 | Platform | Exercise | Concepts / status |
 |---|---|---|
-| Exercism | [Black Jack](Exercism/Black_Jack.py) | Card-value mapping, function composition, comparisons, Boolean logic, tuples, and chained comparisons. Tests reported as passed. |
+| Exercism | [Black Jack](Exercism/Black_Jack.py) | Card-value mapping, function composition, comparisons, Boolean logic, tuples, and chained comparisons. Tests previously reported as passed. |
 | Exercism | [Meltdown Mitigation](Exercism/Meltdown_Mitigation.py) | Arithmetic, percentages, compound Boolean conditions, classification, and boundary cases. Further correction and testing required, especially inclusive NORMAL boundaries. |
 
 #### December 10, 2026 — University Electronics Work
@@ -146,10 +157,23 @@ Started the CS50P Loops lecture and watched approximately 40 minutes.
 |---|---|---|
 | [Student rectangle exercise](week-01/Day_11.py) | Lists of dictionaries, dictionary-key access, None, nested loops, row/column logic, f-strings, and ljust | Implemented and reviewed |
 | [Little Sister's Vocabulary](Exercism/Little_Sister's_vocanulary.py) | Prefix construction, iteration, string accumulation with +=, suffix handling, endswith, split, and indexing | Functions implemented; Exercism tests not confirmed |
-| [Remove Vowels](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, in / not in, filtering characters, and constructing a new string | In progress; latest committed version is not yet the final solution |
+| [Remove Vowels](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, in / not in, filtering characters, and constructing a new string | In progress; acceptance not confirmed |
 | String-method review | isalpha, isdigit, isalnum, startswith, and endswith | Studied and practiced |
 
-The student-rectangle exercise applies a list of dictionaries to formatted console output. The Remove Vowels exercise is being refined to build a new string containing non-vowel characters; it is not documented as completed.
+The student-rectangle exercise applies a list of dictionaries to formatted console output. The Remove Vowels exercise is being refined to build a new string from non-vowel characters; it is not documented as completed.
+
+#### December 14, 2026 — Dictionaries, Dictionary Methods, and Problem Solving
+
+| Work / file | Concepts practiced | Status |
+|---|---|---|
+| CS50P Shorts | Dictionaries and Dictionary Methods | First two Shorts completed |
+| [Day 12 practice](week-01/Day_12.py) | Creating dictionaries, keys(), values(), key-based value access, get(), update(), len(), pop(), clear(), and combining dictionaries with while loops and functions | Implemented and reviewed; game logic is still being refined |
+| [Card Games](Exercism/Card_Games.py) | Lists, range(), concatenation, membership checks, averages, indexing, loops, and list mutation | Functions implemented; tests for this file not confirmed |
+| [Vanity Plates](Problem%20Sets/Problem%20Set%202/plates.py) | Input validation, string length, isalpha(), isdigit(), slicing, indexing, and checking plate-number rules | Implemented; CS50 check not confirmed |
+
+The Day 12 practice explores the relationship between dictionary keys and values, including iterating through keys and values, retrieving a value by key, and the difference between pop() (removing one selected item) and clear() (removing all items). It also combines these methods with a while loop to build a small guessing-game experiment.
+
+The Card Games file contains implementations of the Exercism Black Jack functions. Its current repository version is documented as practice code; no new platform test result is claimed.
 
 ## Exercism Progress
 
@@ -158,11 +182,12 @@ The student-rectangle exercise applies a list of dictionaries to formatted conso
 | Guido's Gorgeous Lasagna | Completed |
 | Currency Exchange | Tests reported as passed |
 | Ghost Gobble Arcade Game | Tests reported as passed |
-| Black Jack | Tests reported as passed |
+| Black Jack | Tests previously reported as passed |
 | Meltdown Mitigation | Requires correction and further testing |
 | Little Sister's Essay | Functions implemented; tests not confirmed |
 | Little Sister's Vocabulary | Functions implemented; tests not confirmed |
 | Make Word Groups | Practiced during loop study; platform submission / test result not confirmed |
+| [Card Games](Exercism/Card_Games.py) | Functions implemented in the current file; test result not confirmed |
 
 ## HackerRank Progress
 
@@ -197,10 +222,11 @@ The student-rectangle exercise applies a list of dictionaries to formatted conso
 | Conditional logic | if, elif, else, match/case |
 | Boolean logic | and, or, not, comparisons |
 | Strings | Methods, slicing, formatting, immutability, membership tests |
-| String properties | isalpha, isdigit, isalnum, startswith, endswith |
+| String properties | isalpha, isdigit, isalnum, startswith, endswith, lower, ljust |
 | Iteration | for, while, range, string iteration |
 | Loop control | break, while True, accumulator pattern |
 | Data structures | Lists, dictionaries, tuples, lists of dictionaries |
+| Dictionary operations | keys, values, key-based lookup, get, update, pop, clear |
 | Nested iteration | Nested loops, row and column logic |
 | Problem-solving | Input validation, debugging, boundary conditions, testing |
 
@@ -212,7 +238,7 @@ The student-rectangle exercise applies a list of dictionaries to formatted conso
 - Projects/ — Small independent Python projects.
 - Reviews/ — Learning reviews and revision notes.
 - week-00/ — Personal Week 01 archive and its six study days.
-- week-01/ — Personal practice files and review work.
+- week-01/ — Personal practice files and review work, including Day 09–Day 12.
 - week-02/ — CS50P Loops lecture notes and progress.
 - week-03/ to week-09/ — Folders reserved for later CS50P topics.
 - Elzero_Course/ — Earlier Python learning material, kept separate from CS50P.
