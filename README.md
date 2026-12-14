@@ -78,9 +78,9 @@ Progress is recorded conservatively: implemented does not automatically mean tes
 | Exercise / file | Concepts | Current status |
 |---|---|---|
 | [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | String iteration, isupper, lower, and camelCase-to-snake_case conversion | CS50 checks reported as passed |
-| [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | while loops, input validation, accepted coin values, arithmetic, and change calculation | Successful completion reported |
-| [Just setting up my twttr (Remove Vowels)](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, in / not in, character filtering, and building a new string | In progress; final acceptance not confirmed |
-| [Vanity Plates](Problem%20Sets/Problem%20Set%202/plates.py) | String length, isalpha, isdigit, slicing, indexing, and validation rules | Implemented; CS50 check not confirmed |
+| [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | while loops, input validation, accepted coin values, arithmetic, and change calculation | Passed CS50 Check |
+| [Just setting up my twttr (Remove Vowels)](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, in / not in, character filtering, and building a new string | Passed CS50 Check |
+| [Vanity Plates](Problem%20Sets/Problem%20Set%202/plates.py) | String length, isalpha, isdigit, slicing, indexing, and validation rules | Passed CS50 Check |
 
 The remaining Problem Set 2 exercises have not been recorded as completed. The problem set will remain in progress until all exercises are implemented and checked.
 
@@ -148,7 +148,7 @@ Started the CS50P Loops lecture and watched approximately 40 minutes.
 | while True and break | Positive-number input validation |
 | Accumulator pattern | Initializing total = 0 and updating it with total += number |
 | [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | CS50 checks reported as passed |
-| [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | Successful completion reported |
+| [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | Passed CS50 Check |
 | [Day 10 practice](week-01/Day_10.py) | Positive input validation and repeated output using for / range |
 
 #### December 13, 2026 — Iteration, Data Structures, and String Processing
