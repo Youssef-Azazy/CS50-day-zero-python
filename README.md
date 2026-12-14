@@ -77,7 +77,7 @@ Progress is recorded conservatively: implemented does not automatically mean tes
 
 | Exercise / file | Concepts | Current status |
 |---|---|---|
-| [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | String iteration, isupper, lower, and camelCase-to-snake_case conversion | CS50 checks reported as passed |
+| [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | String iteration, isupper, lower, and camelCase-to-snake_case conversion | Passed CS50 Check |
 | [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | while loops, input validation, accepted coin values, arithmetic, and change calculation | Passed CS50 Check |
 | [Just setting up my twttr (Remove Vowels)](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, in / not in, character filtering, and building a new string | Passed CS50 Check |
 | [Vanity Plates](Problem%20Sets/Problem%20Set%202/plates.py) | String length, isalpha, isdigit, slicing, indexing, and validation rules | Passed CS50 Check |
@@ -147,7 +147,7 @@ Started the CS50P Loops lecture and watched approximately 40 minutes.
 | range | Generating numeric sequences, including ranges from 1 to n |
 | while True and break | Positive-number input validation |
 | Accumulator pattern | Initializing total = 0 and updating it with total += number |
-| [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | CS50 checks reported as passed |
+| [Camel Case](Problem%20Sets/Problem%20Set%202/camel.py) | Passed CS50 Check |
 | [Coke Machine](Problem%20Sets/Problem%20Set%202/coke.py) | Passed CS50 Check |
 | [Day 10 practice](week-01/Day_10.py) | Positive input validation and repeated output using for / range |
 
@@ -157,10 +157,10 @@ Started the CS50P Loops lecture and watched approximately 40 minutes.
 |---|---|---|
 | [Student rectangle exercise](week-01/Day_11.py) | Lists of dictionaries, dictionary-key access, None, nested loops, row/column logic, f-strings, and ljust | Implemented and reviewed |
 | [Little Sister's Vocabulary](Exercism/Little_Sister's_vocanulary.py) | Prefix construction, iteration, string accumulation with +=, suffix handling, endswith, split, and indexing | Functions implemented; Exercism tests not confirmed |
-| [Remove Vowels](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, in / not in, filtering characters, and constructing a new string | In progress; acceptance not confirmed |
+| [Remove Vowels](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, in / not in, filtering characters, and constructing a new string | Passed CS50 Check |
 | String-method review | isalpha, isdigit, isalnum, startswith, and endswith | Studied and practiced |
 
-The student-rectangle exercise applies a list of dictionaries to formatted console output. The Remove Vowels exercise is being refined to build a new string from non-vowel characters; it is not documented as completed.
+The student-rectangle exercise applies a list of dictionaries to formatted console output. The Remove Vowels exercise has passed the CS50 check.
 
 #### December 14, 2026 — Dictionaries, Dictionary Methods, and Problem Solving
 
@@ -169,7 +169,7 @@ The student-rectangle exercise applies a list of dictionaries to formatted conso
 | CS50P Shorts | Dictionaries and Dictionary Methods | First two Shorts completed |
 | [Day 12 practice](week-01/Day_12.py) | Creating dictionaries, keys(), values(), key-based value access, get(), update(), len(), pop(), clear(), and combining dictionaries with while loops and functions | Implemented and reviewed; game logic is still being refined |
 | [Card Games](Exercism/Card_Games.py) | Lists, range(), concatenation, membership checks, averages, indexing, loops, and list mutation | Functions implemented; tests for this file not confirmed |
-| [Vanity Plates](Problem%20Sets/Problem%20Set%202/plates.py) | Input validation, string length, isalpha(), isdigit(), slicing, indexing, and checking plate-number rules | Implemented; CS50 check not confirmed |
+| [Vanity Plates](Problem%20Sets/Problem%20Set%202/plates.py) | Input validation, string length, isalpha(), isdigit(), slicing, indexing, and checking plate-number rules | Passed CS50 Check |
 
 The Day 12 practice explores the relationship between dictionary keys and values, including iterating through keys and values, retrieving a value by key, and the difference between pop() (removing one selected item) and clear() (removing all items). It also combines these methods with a while loop to build a small guessing-game experiment.
 
