@@ -30,9 +30,9 @@
 | Exercise | File | Status |
 |---|---|---|
 | Camel Case | [camel.py](../Problem%20Sets/Problem%20Set%202/camel.py) | CS50 checks reported as passed |
-| Coke Machine | [coke.py](../Problem%20Sets/Problem%20Set%202/coke.py) | Successful completion reported |
-| Just setting up my twttr (Remove Vowels) | [twttr.py](../Problem%20Sets/Problem%20Set%202/twttr.py) | In progress; final acceptance not confirmed |
-| Vanity Plates | [plates.py](../Problem%20Sets/Problem%20Set%202/plates.py) | Implemented; CS50 check not confirmed |
+| Coke Machine | [coke.py](../Problem%20Sets/Problem%20Set%202/coke.py) | Passed CS50 Check |
+| Just setting up my twttr (Remove Vowels) | [twttr.py](../Problem%20Sets/Problem%20Set%202/twttr.py) | Passed CS50 Check |
+| Vanity Plates | [plates.py](../Problem%20Sets/Problem%20Set%202/plates.py) | Passed CS50 Check |
 
 **Overall status:** Problem Set 2 is still in progress. Do not mark it complete until all remaining exercises are implemented and checked.
 
