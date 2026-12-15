@@ -1,9 +1,12 @@
 # CS50P Week 02 — Loops
 
-## Lecture Progress
+## Lecture and Shorts Progress
 
-- [x] Started the Loops lecture
-- [ ] Complete the full lecture and review the remaining Shorts
+- [x] Started the Loops lecture.
+- [ ] Complete the full Loops lecture and review the remaining material.
+- [x] Watched the first two Dictionaries Shorts:
+  - Dictionaries
+  - Dictionary Methods
 
 ## Topics and Practice
 
@@ -16,8 +19,10 @@
 | Accumulator pattern | Practiced | Initialized total = 0 and updated it using total += number |
 | Strings and iteration | Practiced | Iterated over strings, checked character properties, and filtered characters |
 | Lists | Practiced | Worked with a list of student dictionaries |
-| Dictionaries | Practiced | Accessed dictionary values through keys and handled None |
-| len | Practiced | Used sequence length to control iteration |
+| Dictionaries | Studied and practiced | Created dictionaries, iterated through keys and values, and retrieved values by key |
+| Dictionary methods | Studied and practiced | Used get(), update(), pop(), and clear() |
+| len | Practiced | Used sequence and dictionary length to control iteration |
+| Membership | Practiced | Used in and not in with strings and dictionaries |
 | Nested loops | Practiced | Built a hollow square / rectangle using row and column loops |
 
 ## Problem Set 2
@@ -25,22 +30,31 @@
 | Exercise | File | Status |
 |---|---|---|
 | Camel Case | [camel.py](../Problem%20Sets/Problem%20Set%202/camel.py) | CS50 checks reported as passed |
-| Coke Machine | [coke.py](../Problem%20Sets/Problem%20Set%202/coke.py) | Successful completion reported |
-| Just setting up my twttr (Remove Vowels) | [Day_07.py](../Problem%20Sets/Problem%20Set%202/twttr.py) | In progress; latest committed version is not the final solution |
+| Coke Machine | [coke.py](../Problem%20Sets/Problem%20Set%202/coke.py) | Passed CS50 Check |
+| Just setting up my twttr (Remove Vowels) | [twttr.py](../Problem%20Sets/Problem%20Set%202/twttr.py) | Passed CS50 Check |
+| Vanity Plates | [plates.py](../Problem%20Sets/Problem%20Set%202/plates.py) | Passed CS50 Check |
 
 **Overall status:** Problem Set 2 is still in progress. Do not mark it complete until all remaining exercises are implemented and checked.
 
 ## Independent Practice
 
 - [Day 10](../week-01/Day_10.py): positive input validation with while True and break; repeated output using for and range.
-- [Student rectangle exercise](../week-01/Day_11.py): list of dictionaries, nested loops, row/column logic, formatted strings, and ljust.
+- [Student rectangle exercise — Day 11](../week-01/Day_11.py): list of dictionaries, nested loops, row/column logic, formatted strings, and ljust.
+- [Day 12 — Dictionaries](../week-01/Day_12.py): dictionary creation, keys(), values(), key-based lookup, get(), update(), pop(), clear(), len(), and a small guessing-game experiment using while.
 - [Little Sister's Vocabulary](../Exercism/Little_Sister's_vocanulary.py): prefix construction, iteration, string accumulation, suffix handling, split, and indexing.
 - String-method review: isalpha, isdigit, isalnum, startswith, and endswith.
+- [Card Games](../Exercism/Card_Games.py): functions for round lists, membership, card averages, and list mutation; test result not confirmed.
 
 ## Learning Notes
 
-- A for loop can iterate over strings, lists, and ranges.
+- A for loop can iterate over strings, lists, dictionary keys, and dictionary values.
 - A loop variable can represent each item directly; range and indexing are useful when the position is needed.
+- A dictionary key can be used to retrieve its corresponding value with dictionary[key].
+- keys() returns the dictionary's keys; values() returns its values.
+- get() can provide a fallback when a key is missing.
+- update() adds or updates dictionary entries.
+- pop(key) removes one selected entry and returns its value; clear() removes all entries.
+- len() can be used to control a loop based on the number of remaining dictionary entries.
 - A list of dictionaries can represent structured records such as students.
 - Nested loops can separate row logic from column logic.
 - Accumulation with += builds a result incrementally.
