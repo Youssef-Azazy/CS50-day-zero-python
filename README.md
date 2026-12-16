@@ -200,6 +200,7 @@ Kept the study session intentionally light because a university exam is schedule
 
 | Exercise | Current status |
 |---|---|
+| Loops | All six functions implemented; complete exercise test suite passed on December 16, 2026 |
 | Guido's Gorgeous Lasagna | Completed |
 | Currency Exchange | Tests reported as passed |
 | Ghost Gobble Arcade Game | Tests reported as passed |
