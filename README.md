@@ -6,7 +6,7 @@ My focus is on understanding programming fundamentals, solving problems independ
 
 ## Current Snapshot
 
-**Last updated:** December 15, 2026  
+**Last updated:** December 16, 2026  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub
 
 | Area | Status |
@@ -15,7 +15,7 @@ My focus is on understanding programming fundamentals, solving problems independ
 | CS50P Problem Set 1 | Completed |
 | CS50P Problem Set 2 — Loops | In progress |
 | CS50P Dictionaries Shorts | First two Shorts completed |
-| Exercism | Ongoing practice |
+| Exercism | Loops exercise — all tests passed on December 16, 2026 |
 | HackerRank | Ongoing practice |
 | Independent Python projects | Several small programs and integrated exercises |
 
@@ -177,9 +177,24 @@ The Day 12 practice explores the relationship between dictionary keys and values
 
 The Card Games file contains implementations of the Exercism Black Jack functions. Its current repository version is documented as practice code; no new platform test result is claimed.
 
-### Personal Week 03 — Started December 15, 2026 (Day 13)
+### Personal Week 03 — Started December 15, 2026 (Days 13–14)
 
 **Status: In progress**
+
+#### December 16, 2026 — Exercism Loops (Light Study Day)
+
+Kept the study session intentionally light because a university exam is scheduled for the following day. Instead of stopping completely, completed one Exercism exercise and ran its test suite successfully.
+
+| Exercise / function | Concepts practiced | Status |
+|---|---|---|
+| `round_scores` | `round()`, list comprehension, list processing | All exercise tests passed |
+| `count_failed_students` | `for` loops, conditions, counters, inclusive boundaries (`<= 40`) | All exercise tests passed |
+| `above_threshold` | Iteration, conditional filtering, `append()`, building a new list | All exercise tests passed |
+| `letter_grades` | Arithmetic, evenly spaced grade thresholds, `range()`, list comprehension, integer conversion | All exercise tests passed |
+| `student_ranking` | `zip()`, paired iteration, counters, f-strings, list construction | All exercise tests passed |
+| `perfect_score` | Nested lists, indexing, early `return`, finding the first match | All exercise tests passed |
+
+**Outcome:** The complete Exercism Loops exercise test suite passed. This was a deliberately lighter session focused on maintaining consistency ahead of the university exam, not on maximizing study hours. Today's work was pushed to GitHub.
 
 ## Exercism Progress
 
@@ -231,10 +246,10 @@ The Card Games file contains implementations of the Exercism Black Jack function
 | String properties | isalpha, isdigit, isalnum, startswith, endswith, lower, ljust |
 | Iteration | for, while, range, string iteration |
 | Loop control | break, while True, accumulator pattern |
-| Data structures | Lists, dictionaries, tuples, lists of dictionaries |
+| Data structures | Lists, dictionaries, tuples, lists of dictionaries, nested lists |
 | Dictionary operations | keys, values, key-based lookup, get, update, pop, clear |
 | Nested iteration | Nested loops, row and column logic |
-| Problem-solving | Input validation, debugging, boundary conditions, testing |
+| List processing | List comprehensions, filtering, `append()`, list reversal, indexing |\n| Problem-solving | Input validation, debugging, boundary conditions, early returns, testing |
 
 ## Repository Structure
 
