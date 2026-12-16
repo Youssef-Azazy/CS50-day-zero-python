@@ -177,13 +177,15 @@ The Day 12 practice explores the relationship between dictionary keys and values
 
 The Card Games file contains implementations of the Exercism Black Jack functions. Its current repository version is documented as practice code; no new platform test result is claimed.
 
-### Personal Week 03 — Started December 15, 2026 (Days 13–14)
+### Personal Week 03 — Started December 15, 2026
 
-**Status: In progress**
+**Status: In progress**  
+**Day 13:** December 15, 2026  
+**Day 14:** Scheduled for December 17, 2026
 
-#### December 16, 2026 — Exercism Loops (Light Study Day)
+#### December 16, 2026 — Exercism Loops (Uncounted Light Practice)
 
-Kept the study session intentionally light because a university exam is scheduled for the following day. Instead of stopping completely, completed one Exercism exercise and ran its test suite successfully.
+This was an intentionally light practice session ahead of a university exam on December 17. It is documented as additional practice, **not as an official personal study day**, and does not advance the personal study-day count. The next official study day remains **Day 14 on December 17, 2026**. Instead of stopping completely, completed one Exercism exercise and ran its test suite successfully.
 
 | Exercise / function | Concepts practiced | Status |
 |---|---|---|
@@ -194,7 +196,7 @@ Kept the study session intentionally light because a university exam is schedule
 | `student_ranking` | `zip()`, paired iteration, counters, f-strings, list construction | All exercise tests passed |
 | `perfect_score` | Nested lists, indexing, early `return`, finding the first match | All exercise tests passed |
 
-**Outcome:** The complete Exercism Loops exercise test suite passed. This was a deliberately lighter session focused on maintaining consistency ahead of the university exam, not on maximizing study hours. Today's work was pushed to GitHub.
+**Outcome:** The complete Exercism Loops exercise test suite passed. This was additional practice to maintain consistency ahead of the university exam; it does not count toward the six-day weekly study schedule or change the Day 14 label. The work was pushed to GitHub.
 
 ## Exercism Progress
 
