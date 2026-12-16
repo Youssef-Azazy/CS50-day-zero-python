@@ -6,7 +6,7 @@ My focus is on understanding programming fundamentals, solving problems independ
 
 ## Current Snapshot
 
-**Last updated:** December 14, 2026  
+**Last updated:** December 15, 2026  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub
 
 | Area | Status |
@@ -103,6 +103,8 @@ Personal study-day labels are separate from official CS50P week numbers.
 
 ### Personal Week 02 — Independent Practice and Loops
 
+**Status: Completed on December 14, 2026**
+
 #### December 8, 2026 — Exercism and HackerRank
 
 | Platform | Exercise | Concepts / status |
@@ -174,6 +176,10 @@ The student-rectangle exercise applies a list of dictionaries to formatted conso
 The Day 12 practice explores the relationship between dictionary keys and values, including iterating through keys and values, retrieving a value by key, and the difference between pop() (removing one selected item) and clear() (removing all items). It also combines these methods with a while loop to build a small guessing-game experiment.
 
 The Card Games file contains implementations of the Exercism Black Jack functions. Its current repository version is documented as practice code; no new platform test result is claimed.
+
+### Personal Week 03 — Started December 15, 2026 (Day 13)
+
+**Status: In progress**
 
 ## Exercism Progress
 
