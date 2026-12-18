@@ -6,7 +6,7 @@ My focus is on understanding programming fundamentals, solving problems independ
 
 ## Current Snapshot
 
-**Last updated:** December 15, 2026  
+**Last updated:** December 16, 2026  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub
 
 | Area | Status |
@@ -15,7 +15,7 @@ My focus is on understanding programming fundamentals, solving problems independ
 | CS50P Problem Set 1 | Completed |
 | CS50P Problem Set 2 — Loops | In progress |
 | CS50P Dictionaries Shorts | First two Shorts completed |
-| Exercism | Ongoing practice |
+| Exercism | Loops exercise — all tests passed on December 16, 2026 |
 | HackerRank | Ongoing practice |
 | Independent Python projects | Several small programs and integrated exercises |
 
@@ -177,14 +177,32 @@ The Day 12 practice explores the relationship between dictionary keys and values
 
 The Card Games file contains implementations of the Exercism Black Jack functions. Its current repository version is documented as practice code; no new platform test result is claimed.
 
-### Personal Week 03 — Started December 15, 2026 (Day 13)
+### Personal Week 03 — Started December 15, 2026
 
-**Status: In progress**
+**Status: In progress**  
+**Day 13:** December 15, 2026  
+**Day 14:** Scheduled for December 17, 2026
+
+#### December 16, 2026 — Exercism Loops (Uncounted Light Practice)
+
+This was an intentionally light practice session ahead of a university exam on December 17. It is documented as additional practice, **not as an official personal study day**, and does not advance the personal study-day count. The next official study day remains **Day 14 on December 17, 2026**. Instead of stopping completely, completed one Exercism exercise and ran its test suite successfully.
+
+| Exercise / function | Concepts practiced | Status |
+|---|---|---|
+| `round_scores` | `round()`, list comprehension, list processing | All exercise tests passed |
+| `count_failed_students` | `for` loops, conditions, counters, inclusive boundaries (`<= 40`) | All exercise tests passed |
+| `above_threshold` | Iteration, conditional filtering, `append()`, building a new list | All exercise tests passed |
+| `letter_grades` | Arithmetic, evenly spaced grade thresholds, `range()`, list comprehension, integer conversion | All exercise tests passed |
+| `student_ranking` | `zip()`, paired iteration, counters, f-strings, list construction | All exercise tests passed |
+| `perfect_score` | Nested lists, indexing, early `return`, finding the first match | All exercise tests passed |
+
+**Outcome:** The complete Exercism Loops exercise test suite passed. This was additional practice to maintain consistency ahead of the university exam; it does not count toward the six-day weekly study schedule or change the Day 14 label. The work was pushed to GitHub.
 
 ## Exercism Progress
 
 | Exercise | Current status |
 |---|---|
+| Loops | All six functions implemented; complete exercise test suite passed on December 16, 2026 |
 | Guido's Gorgeous Lasagna | Completed |
 | Currency Exchange | Tests reported as passed |
 | Ghost Gobble Arcade Game | Tests reported as passed |
@@ -231,10 +249,10 @@ The Card Games file contains implementations of the Exercism Black Jack function
 | String properties | isalpha, isdigit, isalnum, startswith, endswith, lower, ljust |
 | Iteration | for, while, range, string iteration |
 | Loop control | break, while True, accumulator pattern |
-| Data structures | Lists, dictionaries, tuples, lists of dictionaries |
+| Data structures | Lists, dictionaries, tuples, lists of dictionaries, nested lists |
 | Dictionary operations | keys, values, key-based lookup, get, update, pop, clear |
 | Nested iteration | Nested loops, row and column logic |
-| Problem-solving | Input validation, debugging, boundary conditions, testing |
+| List processing | List comprehensions, filtering, `append()`, list reversal, indexing |\n| Problem-solving | Input validation, debugging, boundary conditions, early returns, testing |
 
 ## Repository Structure
 
