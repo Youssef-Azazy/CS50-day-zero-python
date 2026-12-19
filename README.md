@@ -6,8 +6,8 @@ This repository documents the concepts I study, the exercises I implement, the p
 
 ## Current Snapshot
 
-**Last updated:** December 15, 2026  
-**Personal study day:** Day 14  
+**Last updated:** December 19, 2026  
+**Personal study day:** Day 15  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub  
 **Study schedule:** 6 days per week
 
@@ -15,10 +15,10 @@ This repository documents the concepts I study, the exercises I implement, the p
 |---|---|
 | CS50P Problem Set 0 | Completed |
 | CS50P Problem Set 1 | Completed |
-| CS50P Problem Set 2 — Loops | In progress; five exercises passed CS50 Check |
+| CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
 | CS50P Shorts | First five completed |
 | Exercism Queue / Lists practice | Seven exercises completed; all tests passed |
-| Exercism Treasure Records exercise | Implemented |
+| Exercism Treasure Records exercise | Implemented; full test suite not confirmed |
 | Independent Python practice | Ongoing |
 
 Progress is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
@@ -31,7 +31,7 @@ Progress is recorded conservatively: implemented does not automatically mean tes
 |---|---|---|
 | Week 00 | Functions and Variables | Completed |
 | Week 01 | Conditionals | Completed |
-| Week 02 | Loops | In progress |
+| Week 02 | Loops | Problem Set completed; lecture completion not separately confirmed |
 | Week 03 | Exceptions | Not started |
 | Week 04 | Libraries | Not started |
 | Week 05 | Unit Tests | Not started |
@@ -80,9 +80,9 @@ Completed the first five Shorts:
 
 ### Problem Set 2 — Loops
 
-**Status: In progress**
+**Status: Completed**
 
-The following five exercises have passed CS50 Check:
+All five exercises passed CS50 Check:
 
 | Exercise / file | Main concepts | Status |
 |---|---|---|
@@ -92,7 +92,7 @@ The following five exercises have passed CS50 Check:
 | [Twttr](Problem%20Sets/Problem%20Set%202/twttr.py) | String iteration, membership checks, filtering, and constructing a new string | Passed CS50 Check |
 | [Nutrition](Problem%20Sets/Problem%20Set%202/nutrition.py) | Dictionaries, `input().lower()`, membership checks, and calorie lookup | Passed CS50 Check |
 
-Problem Set 2 remains in progress until every required exercise is completed and checked.
+Problem Set 2 is completed; all five required exercises listed above passed CS50 Check.
 
 ---
 
@@ -270,6 +270,46 @@ I converted each inner Tuple into a List so I could remove the unwanted element 
 
 This exercise reinforced the difference between mutable Lists and immutable Tuples, and showed how to transform nested structured data into formatted text.
 
+
+### Personal Week 03 — Day 15
+
+**Date:** December 19, 2026  
+**Status:** Completed
+
+#### Day 15 — Exercism: Mecha Munch Management
+
+Completed the **Mecha Munch Management** exercise and confirmed that **all tasks passed** on Exercism.
+
+Implemented the following functions:
+
+| Function | Purpose |
+|---|---|
+| `add_item()` | Added items to the user's shopping cart and updated item counts |
+| `read_notes()` | Counted repeated notes using a dictionary |
+| `update_recipes()` | Applied recipe updates to an existing dictionary |
+| `sort_entries()` | Sorted shopping-cart entries alphabetically |
+| `send_to_store()` | Combined cart quantities with aisle information and sorted the store list in reverse alphabetical order |
+| `update_store_inventory()` | Reduced inventory quantities, preserved aisle and refrigeration data, and marked zero-quantity items as `Out of Stock` |
+
+**Concepts practiced:**
+
+- Dictionary copying and updating.
+- Counting occurrences with `dict.get()`.
+- Iterating through dictionaries and using `items()`.
+- Sorting dictionary entries with `sorted()` and `reversed()`.
+- List concatenation and slicing.
+- Membership checks with `in`.
+- Conditional logic and handling missing keys.
+- Preserving nested data while constructing an updated dictionary.
+- Translating a multi-step problem specification into small, testable functions.
+
+**Files added to the repository:**
+
+- [Day 15 practice file](week-02/Day_15.py)
+- [Mecha Munch Management solution](Exercism/Mecha_Munch_Managment.py)
+- [Inventory Management practice](Exercism/Inventory_Management.py) — implementation uploaded; full test result not confirmed.
+
+
 ---
 
 ## Independent Practice — Exercism
@@ -277,6 +317,8 @@ This exercise reinforced the difference between mutable Lists and immutable Tupl
 | Exercise | Progress |
 |---|---|
 | Loops | Six functions implemented; complete exercise test suite passed on December 16, 2026 |
+| Mecha Munch Management | Six functions implemented; all tasks passed on December 19, 2026 |
+| Inventory Management | Core inventory functions implemented; full test result not confirmed |
 | Guido's Gorgeous Lasagna | Completed |
 | Currency Exchange | Tests reported as passed |
 | Ghost Gobble Arcade Game | Tests reported as passed |
