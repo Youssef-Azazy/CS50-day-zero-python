@@ -6,8 +6,8 @@ This repository documents the concepts I study, the exercises I implement, the p
 
 ## Current Snapshot
 
-**Last updated:** December 19, 2026  
-**Personal study day:** Day 15  
+**Last updated:** December 23, 2026  
+**Personal study day:** Day 16  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub  
 **Study schedule:** 6 days per week
 
@@ -16,9 +16,9 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Problem Set 0 | Completed |
 | CS50P Problem Set 1 | Completed |
 | CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
-| CS50P Shorts | First five completed |
+| CS50P Shorts | First five Shorts and all Loops Shorts completed |
 | Exercism Queue / Lists practice | Seven exercises completed; all tests passed |
-| Exercism Treasure Records exercise | Implemented; full test suite not confirmed |
+| Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
 | Independent Python practice | Ongoing |
 
 Progress is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
@@ -31,7 +31,7 @@ Progress is recorded conservatively: implemented does not automatically mean tes
 |---|---|---|
 | Week 00 | Functions and Variables | Completed |
 | Week 01 | Conditionals | Completed |
-| Week 02 | Loops | Problem Set completed; lecture completion not separately confirmed |
+| Week 02 | Loops | Lecture, Shorts, and Problem Set completed |
 | Week 03 | Exceptions | Not started |
 | Week 04 | Libraries | Not started |
 | Week 05 | Unit Tests | Not started |
@@ -218,7 +218,7 @@ Completed and passed CS50 Check for:
 - `twttr.py`
 - `nutrition.py`
 
-Problem Set 2 remains in progress.
+Problem Set 2 is completed; all five required exercises passed CS50 Check.
 
 **Nutrition exercise**
 
@@ -309,6 +309,48 @@ Implemented the following functions:
 - [Mecha Munch Management solution](Exercism/Mecha_Munch_Managment.py)
 - [Inventory Management practice](Exercism/Inventory_Management.py) — implementation uploaded; full test result not confirmed.
 
+
+### Personal Week 03 — Day 16
+
+**Date:** December 23, 2026  
+**Status:** Completed
+
+#### Day 16 — Python Sets and Exercism Practice
+
+**Independent Python practice — [Day 16](week-02/Day_16.py)**
+
+Worked on a food and drink classification task using Python Sets and reusable functions.
+
+Implemented:
+
+| Function | Purpose |
+|---|---|
+| `clean_ingredients()` | Converted an ingredient collection into a set and returned it with the dish name as a tuple |
+| `check_drinks()` | Used `isdisjoint()` to determine whether a drink contains any listed alcohol ingredients |
+| `categorize_dish()` | Used `issubset()` to classify ingredients against dietary-category sets |
+| `tag_special_ingredients()` | Used `intersection()` to identify special ingredients |
+| `compile_ingredients()` | Used `update()` to combine ingredients from multiple dishes |
+| `separate_appetizers()` | Used set difference to separate dishes from appetizers |
+| `singleton_ingredients()` | Used `difference()` to find ingredients outside a supplied intersection |
+
+**Concepts practiced:**
+
+- Creating and converting Sets.
+- Set methods: `isdisjoint()`, `issubset()`, `intersection()`, `update()`, and `difference()`.
+- Iterating through collections.
+- Tuple construction and unpacking.
+- Function composition and returning structured data.
+- Using imported constants to keep category data separate from processing logic.
+
+**New Exercism files uploaded:**
+
+| Exercise | File | Progress |
+|---|---|---|
+| Triangle | [Triangle.py](Exercism/Triangle.py) | All exercise tests passed |
+| Locomotive Engineer | [Locomotive_Engineer.py](Exercism/Locomotive_Engineer.py) | Solution uploaded; test status not recorded here |
+| Leap | [Leap.py](Exercism/Leap.py) | Solution uploaded; test status not recorded here |
+
+The Triangle exercise reinforced validation rules, Boolean logic, reusable validation functions, and the distinction between equilateral, isosceles, and scalene triangles. The Exercism definition used here treats an equilateral triangle as isosceles.
 
 ---
 
