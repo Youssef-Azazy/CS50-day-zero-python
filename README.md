@@ -6,8 +6,9 @@ This repository documents the concepts I study, the exercises I implement, the p
 
 ## Current Snapshot
 
-**Last updated:** December 24, 2026  
-**Personal study day:** Day 17  
+**Last updated:** December 26, 2026  
+**Personal study day:** Day 18  
+**Personal study week:** Week 03 completed; Week 04 starts December 27, 2026  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub  
 **Study schedule:** 6 days per week
 
@@ -16,8 +17,8 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Problem Set 0 | Completed |
 | CS50P Problem Set 1 | Completed |
 | CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
-| CS50P Problem Set 3 — Fuel Gauge | Implemented and uploaded; CS50 Check result not confirmed |
-| CS50P Shorts | First five Shorts and all Loops Shorts completed; Exceptions Shorts pending |
+| CS50P Problem Set 3 — Exceptions | In progress: Fuel Gauge and Taqueria uploaded; Grocery List passed CS50 Check |
+| CS50P Shorts | First five Shorts and all Loops Shorts completed; first Exceptions Short watched |
 | Exercism Queue / Lists practice | Seven exercises completed; all tests passed |
 | Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
 | Independent Python practice | Ongoing |
@@ -33,7 +34,7 @@ Progress is recorded conservatively: implemented does not automatically mean tes
 | Week 00 | Functions and Variables | Completed |
 | Week 01 | Conditionals | Completed |
 | Week 02 | Loops | Lecture, Shorts, and Problem Set completed |
-| Week 03 | Exceptions | Lecture studied; Fuel Gauge implemented and uploaded; Shorts pending |
+| Week 03 | Exceptions | Lecture studied; first Exceptions Short watched; Problem Set 3 in progress |
 | Week 04 | Libraries | Not started |
 | Week 05 | Unit Tests | Not started |
 | Week 06 | File I/O | Not started |
@@ -50,6 +51,8 @@ Completed the first five Shorts:
 3. For Loops
 4. List Comprehensions
 5. Dictionary Comprehensions
+
+Also completed all Shorts for the Loops topic. On December 26, 2026, started the Exceptions Shorts and watched the first video.
 
 ---
 
@@ -102,6 +105,8 @@ Problem Set 2 is completed; all five required exercises listed above passed CS50
 | Exercise / file | Main concepts | Status |
 |---|---|---|
 | [Fuel Gauge](Problem%20Sets/Problem%20Set%203/fuel.py) | Parsing a fraction, integer conversion, exception handling, input retry, percentage calculation, rounding, and conditional output | Implemented and uploaded; CS50 Check result not confirmed |
+| [Grocery List](Problem%20Sets/Problem%20Set%203/grocery.py) | Lists, input normalization with `upper()`, `EOFError`, sorting, removing duplicates with `dict.fromkeys()`, and counting occurrences with `count()` | Passed CS50 Check |
+| [Taqueria](Problem%20Sets/Problem%20Set%203/taqueria.py) | Dictionaries, membership checks, `title()`, accumulating totals, formatted currency output, and `EOFError` | Implemented and uploaded; CS50 Check result not confirmed |
 
 ---
 
@@ -388,6 +393,43 @@ Studied the CS50P Exceptions lecture and worked on the Fuel Gauge problem from P
 - [Day 17 practice file](week-02/Day_17.py)
 
 **Progress note:** The solution was uploaded to GitHub. CS50 Check acceptance has not been confirmed, and input validation for all negative-number edge cases still needs review.
+
+
+### Personal Week 03 — Day 18
+
+**Date:** December 26, 2026  
+**Status:** Completed — Personal Week 03 finished
+
+#### Day 18 — CS50P Problem Set 3 and Exceptions Shorts
+
+Worked on the Exceptions problem set and completed the third personal study week.
+
+**Problem Set 3 progress:**
+
+- Completed Grocery List and confirmed that it passed CS50 Check.
+- Implemented and uploaded Taqueria; its CS50 Check result has not been confirmed.
+- Fuel Gauge remains uploaded; its CS50 Check result has not been confirmed.
+
+**Concepts practiced:**
+
+- Handling end-of-input with `EOFError` and `break`.
+- Working with lists using `append()`, `sort()`, and `count()`.
+- Removing duplicate values with `dict.fromkeys()` while retaining first-occurrence order.
+- Using `sorted()` / `sort()` and understanding the difference between returning a new sorted list and modifying a list in place.
+- Iterating over unique items and counting their occurrences in the original list.
+- Using dictionaries for menu-price lookup and membership checks.
+- Updating a running total with `+=` and formatting currency with an f-string.
+- Understanding loop placement so final output is printed only after all input has been collected.
+
+**CS50P Shorts:**
+
+- Started the Exceptions Shorts and watched the first video.
+
+**Personal study milestone:**
+
+- Day 18 completed.
+- Personal Week 03 completed (Days 13–18).
+- Personal Week 04 is scheduled to begin on December 27, 2026.
 
 ---
 
