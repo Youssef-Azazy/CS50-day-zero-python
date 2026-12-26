@@ -2,11 +2,14 @@
 
 ## Lecture and Shorts Progress
 
-- [x] Started the Loops lecture.
-- [ ] Complete the full Loops lecture and review the remaining material.
-- [x] Watched the first two Dictionaries Shorts:
+- [x] Completed the CS50P Loops lecture.
+- [x] Completed all Shorts for the Loops topic.
+- [x] Completed the first five foundational Shorts:
   - Dictionaries
   - Dictionary Methods
+  - For Loops
+  - List Comprehensions
+  - Dictionary Comprehensions
 
 ## Topics and Practice
 
@@ -29,12 +32,13 @@
 
 | Exercise | File | Status |
 |---|---|---|
-| Camel Case | [camel.py](../Problem%20Sets/Problem%20Set%202/camel.py) | CS50 checks reported as passed |
+| Camel Case | [camel.py](../Problem%20Sets/Problem%20Set%202/camel.py) | Passed CS50 Check |
 | Coke Machine | [coke.py](../Problem%20Sets/Problem%20Set%202/coke.py) | Passed CS50 Check |
 | Just setting up my twttr (Remove Vowels) | [twttr.py](../Problem%20Sets/Problem%20Set%202/twttr.py) | Passed CS50 Check |
 | Vanity Plates | [plates.py](../Problem%20Sets/Problem%20Set%202/plates.py) | Passed CS50 Check |
+| Nutrition | [nutrition.py](../Problem%20Sets/Problem%20Set%202/nutrition.py) | Passed CS50 Check |
 
-**Overall status:** Problem Set 2 is still in progress. Do not mark it complete until all remaining exercises are implemented and checked.
+**Overall status:** Problem Set 2 completed; all five exercises passed CS50 Check.
 
 ## Independent Practice
 
