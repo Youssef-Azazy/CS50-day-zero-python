@@ -450,7 +450,36 @@ Worked on the Exceptions problem set and completed the third personal study week
 | Make Word Groups | Practiced; platform submission / test result not confirmed |
 | Card Games | Functions implemented; test result not confirmed |
 
-### Exercism Loops — Additional Light Practice
+### Exercism Practice Archive
+
+The repository currently contains **18 uploaded Exercism Python exercise files**. This index records what is present in GitHub; file upload alone does not imply that every exercise has passed the Exercism test suite.
+
+| # | Exercise file |
+|---:|---|
+| 1 | [Black Jack](Exercism/Black_Jack.py) |
+| 2 | [Card Games](Exercism/Card_Games.py) |
+| 3 | [Cater Waiter](Exercism/Cater_Waiter.py) |
+| 4 | [Chaitana's Colossal Coaster](Exercism/Chaitana's_Colossal_Coaster.py) |
+| 5 | [Currency Exchange](Exercism/Currency_Exchange.py) |
+| 6 | [Ghost Gobble Arcade Game](Exercism/Ghost_Gobble_Arcade_Game.py) |
+| 7 | [Grains](Exercism/Grains.py) |
+| 8 | [Guido's Gorgeous Lasagna](Exercism/Guido's_Gorgeous_Lasagna.py) |
+| 9 | [Inventory Management](Exercism/Inventory_Management.py) |
+| 10 | [Leap](Exercism/Leap.py) |
+| 11 | [Little Sister's Essay](Exercism/Little_Sister's_Essay.py) |
+| 12 | [Little Sister's Vocabulary](Exercism/Little_Sister's_vocanulary.py) |
+| 13 | [Locomotive Engineer](Exercism/Locomotive_Engineer.py) |
+| 14 | [Making the Grade](Exercism/Making_the_Grade.py) |
+| 15 | [Mecha Munch Management](Exercism/Mecha_Munch_Managment.py) |
+| 16 | [Meltdown Mitigation](Exercism/Meltdown_Mitigation.py) |
+| 17 | [Tisbury Treasure Hunt](Exercism/Tisbury_Treasure_Hunt.py) |
+| 18 | [Triangle](Exercism/Triangle.py) |
+
+For verified completion counts, refer to the Exercism dashboard and record only exercises whose tests have been submitted and passed.
+
+---
+
+## Exercism Loops — Additional Light Practice
 
 On December 16, 2026, I completed an additional light practice session ahead of a university exam. This session was recorded separately and did not change the Day 14 study-day label.
 
