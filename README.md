@@ -6,8 +6,8 @@ This repository documents the concepts I study, the exercises I implement, the p
 
 ## Current Snapshot
 
-**Last updated:** December 23, 2026  
-**Personal study day:** Day 16  
+**Last updated:** December 24, 2026  
+**Personal study day:** Day 17  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub  
 **Study schedule:** 6 days per week
 
@@ -16,7 +16,8 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Problem Set 0 | Completed |
 | CS50P Problem Set 1 | Completed |
 | CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
-| CS50P Shorts | First five Shorts and all Loops Shorts completed |
+| CS50P Problem Set 3 — Fuel Gauge | Implemented and uploaded; CS50 Check result not confirmed |
+| CS50P Shorts | First five Shorts and all Loops Shorts completed; Exceptions Shorts pending |
 | Exercism Queue / Lists practice | Seven exercises completed; all tests passed |
 | Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
 | Independent Python practice | Ongoing |
@@ -32,7 +33,7 @@ Progress is recorded conservatively: implemented does not automatically mean tes
 | Week 00 | Functions and Variables | Completed |
 | Week 01 | Conditionals | Completed |
 | Week 02 | Loops | Lecture, Shorts, and Problem Set completed |
-| Week 03 | Exceptions | Not started |
+| Week 03 | Exceptions | Lecture studied; Fuel Gauge implemented and uploaded; Shorts pending |
 | Week 04 | Libraries | Not started |
 | Week 05 | Unit Tests | Not started |
 | Week 06 | File I/O | Not started |
@@ -93,6 +94,14 @@ All five exercises passed CS50 Check:
 | [Nutrition](Problem%20Sets/Problem%20Set%202/nutrition.py) | Dictionaries, `input().lower()`, membership checks, and calorie lookup | Passed CS50 Check |
 
 Problem Set 2 is completed; all five required exercises listed above passed CS50 Check.
+
+### Problem Set 3 — Exceptions
+
+**In progress**
+
+| Exercise / file | Main concepts | Status |
+|---|---|---|
+| [Fuel Gauge](Problem%20Sets/Problem%20Set%203/fuel.py) | Parsing a fraction, integer conversion, exception handling, input retry, percentage calculation, rounding, and conditional output | Implemented and uploaded; CS50 Check result not confirmed |
 
 ---
 
@@ -351,6 +360,34 @@ Implemented:
 | Leap | [Leap.py](Exercism/Leap.py) | Solution uploaded; test status not recorded here |
 
 The Triangle exercise reinforced validation rules, Boolean logic, reusable validation functions, and the distinction between equilateral, isosceles, and scalene triangles. The Exercism definition used here treats an equilateral triangle as isosceles.
+
+### Personal Week 03 — Day 17
+
+**Date:** December 24, 2026  
+**Status:** Completed
+
+#### Day 17 — CS50P Exceptions and Fuel Gauge
+
+Studied the CS50P Exceptions lecture and worked on the Fuel Gauge problem from Problem Set 3.
+
+**Concepts practiced:**
+
+- Handling expected runtime errors with `try` and `except`.
+- Catching `ValueError` for invalid integer input and malformed fractions.
+- Catching `ZeroDivisionError` when the denominator is zero.
+- Using `else` to separate successful execution from exception handling.
+- Using `while True` and `break` to control repeated input.
+- Splitting a fraction string with `split("/")`.
+- Converting input values with `int()`.
+- Calculating and rounding a percentage with `round()`.
+- Applying conditional logic to display `E`, `F`, or a percentage.
+
+**Files uploaded:**
+
+- [Fuel Gauge — Problem Set 3](Problem%20Sets/Problem%20Set%203/fuel.py)
+- [Day 17 practice file](week-02/Day_17.py)
+
+**Progress note:** The solution was uploaded to GitHub. CS50 Check acceptance has not been confirmed, and input validation for all negative-number edge cases still needs review.
 
 ---
 
