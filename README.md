@@ -19,9 +19,9 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
 | CS50P Problem Set 3 — Exceptions | All four exercises implemented; Grocery List and Outdated passed CS50 Check; Fuel Gauge and Taqueria results not confirmed |
 | CS50P Shorts | First five foundational Shorts, all Loops Shorts, and all three Exceptions Shorts completed |
-| Exercism Queue / Lists practice | Seven exercises completed; all tests passed |
+| Exercism overall progress | **20 exercises completed**; earned the **Prolific** badge on Exercism |
 | Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
-| Independent Python practice | Ongoing |
+| Exercism GitHub archive | 19 Python solution files currently tracked in this repository; one of the 20 completed exercises is not represented in this folder yet |
 
 Progress is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
 
@@ -499,7 +499,7 @@ Completed the remaining CS50P Exceptions learning materials and worked through t
 
 ### Exercism Practice Archive
 
-The repository currently contains **19 uploaded Exercism Python exercise files**. This index records what is present in GitHub; file upload alone does not imply that every exercise has passed the Exercism test suite.
+The Exercism account has reached **20 completed exercises**, confirmed by earning the **Prolific** badge. The GitHub `Exercism/` folder currently contains **19 uploaded Python solution files**. This means one completed exercise is not currently represented in this folder. The table below is an inventory of files in GitHub, not a claim that each listed file independently passed its test suite.
 
 | # | Exercise file |
 |---:|---|
@@ -523,7 +523,7 @@ The repository currently contains **19 uploaded Exercism Python exercise files**
 | 18 | [Triangle](Exercism/Triangle.py) |
 | 19 | [Collatz Conjecture](Exercism/Collatz_Conjecture.py) |
 
-For verified completion counts, refer to the Exercism dashboard and record only exercises whose tests have been submitted and passed.
+**Platform milestone:** 20 Exercism exercises completed — Prolific badge earned. The repository archive currently tracks 19 solution files; the missing file should be added when identified.
 
 ---
 
