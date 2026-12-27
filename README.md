@@ -488,10 +488,18 @@ Completed the remaining CS50P Exceptions learning materials and worked through t
 | Little Sister's Vocabulary | Functions implemented; tests not confirmed |
 | Make Word Groups | Practiced; platform submission / test result not confirmed |
 | Card Games | Functions implemented; test result not confirmed |
+| Cater Waiter | Solution uploaded; test result not confirmed |
+| Chaitana's Colossal Coaster | Solution uploaded; test result not confirmed |
+| Collatz Conjecture | Solution uploaded on December 27, 2026; test result not confirmed |
+| Grains | Solution uploaded on December 26, 2026; test result not confirmed |
+| Leap | Solution uploaded; test result not confirmed |
+| Locomotive Engineer | Solution uploaded; test result not confirmed |
+| Making the Grade | Solution uploaded; test result not confirmed |
+| Tisbury Treasure Hunt | Solution uploaded; test result not confirmed |
 
 ### Exercism Practice Archive
 
-The repository currently contains **18 uploaded Exercism Python exercise files**. This index records what is present in GitHub; file upload alone does not imply that every exercise has passed the Exercism test suite.
+The repository currently contains **19 uploaded Exercism Python exercise files**. This index records what is present in GitHub; file upload alone does not imply that every exercise has passed the Exercism test suite.
 
 | # | Exercise file |
 |---:|---|
@@ -513,6 +521,7 @@ The repository currently contains **18 uploaded Exercism Python exercise files**
 | 16 | [Meltdown Mitigation](Exercism/Meltdown_Mitigation.py) |
 | 17 | [Tisbury Treasure Hunt](Exercism/Tisbury_Treasure_Hunt.py) |
 | 18 | [Triangle](Exercism/Triangle.py) |
+| 19 | [Collatz Conjecture](Exercism/Collatz_Conjecture.py) |
 
 For verified completion counts, refer to the Exercism dashboard and record only exercises whose tests have been submitted and passed.
 
