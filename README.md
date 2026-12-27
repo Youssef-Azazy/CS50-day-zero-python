@@ -21,7 +21,7 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Shorts | First five foundational Shorts, all Loops Shorts, and all three Exceptions Shorts completed |
 | Exercism overall progress | **20 exercises completed**; earned the **Prolific** badge on Exercism |
 | Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
-| Exercism GitHub archive | 19 Python solution files currently tracked in this repository; one of the 20 completed exercises is not represented in this folder yet |
+| Exercism GitHub archive | 19 Python solution files currently tracked in this repository; the completed **Hello World** exercise is not yet represented in this folder |
 
 Progress is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
 
@@ -499,7 +499,7 @@ Completed the remaining CS50P Exceptions learning materials and worked through t
 
 ### Exercism Practice Archive
 
-The Exercism account has reached **20 completed exercises**, confirmed by earning the **Prolific** badge. The GitHub `Exercism/` folder currently contains **19 uploaded Python solution files**. This means one completed exercise is not currently represented in this folder. The table below is an inventory of files in GitHub, not a claim that each listed file independently passed its test suite.
+The Exercism account has reached **20 completed exercises**, confirmed by earning the **Prolific** badge. The GitHub `Exercism/` folder currently contains **19 uploaded Python solution files**. The missing archived exercise is **Hello World**. The table below is an inventory of the 19 files currently present in GitHub; Hello World is recorded separately because its solution file has not been uploaded. File presence alone does not imply that every listed file passed its test suite.
 
 | # | Exercise file |
 |---:|---|
@@ -523,7 +523,9 @@ The Exercism account has reached **20 completed exercises**, confirmed by earnin
 | 18 | [Triangle](Exercism/Triangle.py) |
 | 19 | [Collatz Conjecture](Exercism/Collatz_Conjecture.py) |
 
-**Platform milestone:** 20 Exercism exercises completed — Prolific badge earned. The repository archive currently tracks 19 solution files; the missing file should be added when identified.
+**Completed on Exercism but not yet uploaded to this repository:** Hello World.
+
+**Platform milestone:** 20 Exercism exercises completed — Prolific badge earned. The repository archive currently tracks 19 solution files. The one completed exercise not yet archived is Hello World.
 
 ---
 
