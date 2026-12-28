@@ -19,9 +19,9 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
 | CS50P Problem Set 3 — Exceptions | All four exercises implemented; Grocery List and Outdated passed CS50 Check; Fuel Gauge and Taqueria results not confirmed |
 | CS50P Shorts | First five foundational Shorts, all Loops Shorts, and all three Exceptions Shorts completed |
-| Exercism overall progress | **22 exercises completed**; earned the **Prolific** badge on Exercism (20 previously confirmed + 2 additional Day 20 passes) |
+| Exercism overall progress | **24 exercises completed**; earned the **Prolific** badge on Exercism |
 | Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
-| Exercism GitHub archive | **24 Python solution files** currently tracked in this repository; the completed **Hello World** exercise is not yet represented in this folder |
+| Exercism GitHub archive | **24 Python solution files** currently tracked in this repository |
 
 Progress is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
 
@@ -287,7 +287,6 @@ I converted each inner Tuple into a List so I could remove the unwanted element 
 
 This exercise reinforced the difference between mutable Lists and immutable Tuples, and showed how to transform nested structured data into formatted text.
 
-
 ### Personal Week 03 — Day 15
 
 **Date:** December 19, 2026  
@@ -325,7 +324,6 @@ Implemented the following functions:
 - [Day 15 practice file](week-02/Day_15.py)
 - [Mecha Munch Management solution](Exercism/Mecha_Munch_Managment.py)
 - [Inventory Management practice](Exercism/Inventory_Management.py) — implementation uploaded; full test result not confirmed.
-
 
 ### Personal Week 03 — Day 16
 
@@ -397,7 +395,6 @@ Studied the CS50P Exceptions lecture and worked on the Fuel Gauge problem from P
 
 **Progress note:** The solution was uploaded to GitHub. CS50 Check acceptance has not been confirmed, and input validation for all negative-number edge cases still needs review.
 
-
 ### Personal Week 03 — Day 18
 
 **Date:** December 26, 2026  
@@ -433,7 +430,6 @@ Worked on the Exceptions problem set and completed the third personal study week
 - Day 18 completed.
 - Personal Week 03 completed (Days 13–18).
 - Personal Week 04 began on December 27, 2026.
-
 
 ### Personal Week 04 — Day 19
 
@@ -542,7 +538,7 @@ Worked on five Exercism exercises and uploaded their solution files to the repos
 
 ### Exercism Practice Archive
 
-The Exercism account has reached **22 completed exercises**: 20 previously confirmed completions plus the two additional Day 20 exercises, Raindrops and Perfect Numbers, whose tests passed. The GitHub `Exercism/` folder currently contains **24 uploaded Python solution files**. The completed **Hello World** exercise is still not represented in this folder. The table below inventories the 24 files currently present in GitHub. File presence alone does not imply that every listed file passed its test suite.
+The Exercism account has reached **24 completed exercises** and earned the **Prolific** badge. The GitHub `Exercism/` folder currently contains **24 uploaded Python solution files**. The completed exercise count and the number of files in the repository are tracked separately; file presence alone does not imply that every listed file passed its test suite.
 
 | # | Exercise file |
 |---:|---|
@@ -570,10 +566,6 @@ The Exercism account has reached **22 completed exercises**: 20 previously confi
 | 22 | [Perfect Numbers](Exercism/Perfect_Numbers.py) |
 | 23 | [Raindrops](Exercism/Raindrops.py) |
 | 24 | [Reverse String](Exercism/Reverse_String.py) |
-
-**Completed on Exercism but not yet uploaded to this repository:** Hello World.
-
-**Platform milestone:** 22 Exercism exercises completed — Prolific badge earned. The repository archive currently tracks 24 solution files. The completed exercise not yet archived is Hello World. Five additional files are present from Day 20; their test status is recorded individually above.
 
 ---
 
