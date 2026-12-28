@@ -485,7 +485,7 @@ Worked on five Exercism exercises and uploaded their solution files to the repos
 |---|---|---|
 | [Bob](Exercism/bob.py) | `bob.py` | Implemented and uploaded; test result not confirmed |
 | [Darts](Exercism/Darts.py) | `Darts.py` | Implemented and uploaded; test result not confirmed |
-| [Perfect Numbers](Exercism/Perfect_Numbers.py) | `Perfect_Numbers.py` | Final solution passed Exercism tests; the currently committed GitHub file is an earlier draft and still needs to be synchronized with the verified version |
+| [Perfect Numbers](Exercism/Perfect_Numbers.py) | `Perfect_Numbers.py` | Passed Exercism tests; verified solution is synchronized with GitHub |
 | [Raindrops](Exercism/Raindrops.py) | `Raindrops.py` | Passed Exercism tests |
 | [Reverse String](Exercism/Reverse_String.py) | `Reverse_String.py` | Implemented and uploaded; test result not confirmed |
 
@@ -504,7 +504,7 @@ Worked on five Exercism exercises and uploaded their solution files to the repos
 - Applying the distance formula to determine Darts scoring zones; explored `math.sqrt()` as an additional approach, without treating the Libraries topic as completed.
 - Briefly exploring the Python Standard Library's `string` module and its ASCII letter constants (`ascii_lowercase`, `ascii_uppercase`, and `ascii_letters`); this was exploratory and does not mean the CS50P Libraries topic is completed.
 
-**Verified Day 20 outcomes:** Raindrops and Perfect Numbers passed their Exercism tests. Bob, Darts, and Reverse String are recorded as implemented and uploaded, but their test results have not been confirmed. The Perfect Numbers file in the current GitHub commit is an earlier draft; the README records the verified local result without claiming that the committed file has already been updated.
+**Verified Day 20 outcomes:** Raindrops and Perfect Numbers passed their Exercism tests. Bob, Darts, and Reverse String are recorded as implemented and uploaded, but their test results have not been confirmed. The verified Perfect Numbers solution is now synchronized with the GitHub file.
 
 **Repository update:** Five Day 20 solution files were added to the Exercism archive. The root README was updated to reflect the new study day and verified progress.
 
@@ -536,7 +536,7 @@ Worked on five Exercism exercises and uploaded their solution files to the repos
 | Tisbury Treasure Hunt | Solution uploaded; test result not confirmed |
 | Bob | Implemented and uploaded on December 28, 2026; test result not confirmed |
 | Darts | Implemented and uploaded on December 28, 2026; test result not confirmed |
-| Perfect Numbers | Passed Exercism tests on December 28, 2026; the committed GitHub file is an earlier draft and needs synchronization |
+| Perfect Numbers | Passed Exercism tests on December 28, 2026; verified solution synchronized with GitHub |
 | Raindrops | Passed Exercism tests on December 28, 2026 |
 | Reverse String | Implemented and uploaded on December 28, 2026; test result not confirmed |
 
