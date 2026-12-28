@@ -542,7 +542,7 @@ Worked on five Exercism exercises and uploaded their solution files to the repos
 
 ### Exercism Practice Archive
 
-The Exercism account has reached **24 completed exercises**: 20 previously confirmed completions plus the two additional Day 20 exercises, Raindrops and Perfect Numbers, whose tests passed. The GitHub `Exercism/` folder currently contains **24 uploaded Python solution files**. The completed **Hello World** exercise is still not represented in this folder. The table below inventories the 24 files currently present in GitHub. File presence alone does not imply that every listed file passed its test suite.
+The Exercism account has reached **24 completed exercises**: 22 previously confirmed completions plus the two additional Day 20 exercises, Raindrops and Perfect Numbers, whose tests passed. The GitHub `Exercism/` folder currently contains **24 uploaded Python solution files**. The completed **Hello World** exercise is still not represented in this folder. The table below inventories the 24 files currently present in GitHub. File presence alone does not imply that every listed file passed its test suite.
 
 | # | Exercise file |
 |---:|---|
