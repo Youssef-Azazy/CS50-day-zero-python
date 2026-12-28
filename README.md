@@ -6,9 +6,9 @@ This repository documents the concepts I study, the exercises I implement, the p
 
 ## Current Snapshot
 
-**Last updated:** December 27, 2026  
-**Personal study day:** Day 19  
-**Personal study week:** Week 03 completed; Personal Week 04 started December 27, 2026  
+**Last updated:** December 28, 2026  
+**Personal study day:** Day 20  
+**Personal study week:** Personal Week 04 in progress (started December 27, 2026)  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub  
 **Study schedule:** 6 days per week
 
@@ -19,9 +19,9 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
 | CS50P Problem Set 3 — Exceptions | All four exercises implemented; Grocery List and Outdated passed CS50 Check; Fuel Gauge and Taqueria results not confirmed |
 | CS50P Shorts | First five foundational Shorts, all Loops Shorts, and all three Exceptions Shorts completed |
-| Exercism overall progress | **20 exercises completed**; earned the **Prolific** badge on Exercism |
+| Exercism overall progress | **22 exercises completed**; earned the **Prolific** badge on Exercism (20 previously confirmed + 2 additional Day 20 passes) |
 | Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
-| Exercism GitHub archive | 19 Python solution files currently tracked in this repository; the completed **Hello World** exercise is not yet represented in this folder |
+| Exercism GitHub archive | **24 Python solution files** currently tracked in this repository; the completed **Hello World** exercise is not yet represented in this folder |
 
 Progress is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
 
@@ -470,6 +470,43 @@ Completed the remaining CS50P Exceptions learning materials and worked through t
 
 **Milestone:** The Exceptions lecture and all Exceptions Shorts are now complete. Personal Week 04 started on December 27, while the official CS50P Week 04 topic (Libraries) remains upcoming.
 
+### Personal Week 04 — Day 20
+
+**Date:** December 28, 2026  
+**Status:** Completed
+
+#### Day 20 — Exercism Problem Solving and Python Fundamentals
+
+Worked on five Exercism exercises and uploaded their solution files to the repository.
+
+**Exercise progress:**
+
+| Exercise | File | Progress |
+|---|---|---|
+| [Bob](Exercism/bob.py) | `bob.py` | Implemented and uploaded; test result not confirmed |
+| [Darts](Exercism/Darts.py) | `Darts.py` | Implemented and uploaded; test result not confirmed |
+| [Perfect Numbers](Exercism/Perfect_Numbers.py) | `Perfect_Numbers.py` | Final solution passed Exercism tests; the currently committed GitHub file is an earlier draft and still needs to be synchronized with the verified version |
+| [Raindrops](Exercism/Raindrops.py) | `Raindrops.py` | Passed Exercism tests |
+| [Reverse String](Exercism/Reverse_String.py) | `Reverse_String.py` | Implemented and uploaded; test result not confirmed |
+
+**Concepts practiced:**
+
+- Using the modulo operator (`%`) to identify divisors and test divisibility.
+- Generating numeric sequences with `range()`, including custom step values.
+- Iterating directly over a `range` object without converting it into a list.
+- Building a list of proper divisors with `append()`.
+- Summing numeric collections with the built-in `sum()` function.
+- Classifying numbers through `if / elif / else` conditions.
+- Validating input and raising `ValueError` for non-positive values.
+- Working with strings using `strip()`, `isspace()`, `isupper()`, and `endswith()`.
+- Reversing strings through slicing with a negative step (`[::-1]`).
+- Building output strings with an accumulator and using `or` as a fallback expression.
+- Applying the distance formula to determine Darts scoring zones; explored `math.sqrt()` as an additional approach, without treating the Libraries topic as completed.
+
+**Verified Day 20 outcomes:** Raindrops and Perfect Numbers passed their Exercism tests. Bob, Darts, and Reverse String are recorded as implemented and uploaded, but their test results have not been confirmed. The Perfect Numbers file in the current GitHub commit is an earlier draft; the README records the verified local result without claiming that the committed file has already been updated.
+
+**Repository update:** Five Day 20 solution files were added to the Exercism archive. The root README was updated to reflect the new study day and verified progress.
+
 ---
 
 ## Independent Practice — Exercism
@@ -499,7 +536,7 @@ Completed the remaining CS50P Exceptions learning materials and worked through t
 
 ### Exercism Practice Archive
 
-The Exercism account has reached **20 completed exercises**, confirmed by earning the **Prolific** badge. The GitHub `Exercism/` folder currently contains **19 uploaded Python solution files**. The missing archived exercise is **Hello World**. The table below is an inventory of the 19 files currently present in GitHub; Hello World is recorded separately because its solution file has not been uploaded. File presence alone does not imply that every listed file passed its test suite.
+The Exercism account has reached **22 completed exercises**: 20 previously confirmed completions plus the two additional Day 20 exercises, Raindrops and Perfect Numbers, whose tests passed. The GitHub `Exercism/` folder currently contains **24 uploaded Python solution files**. The completed **Hello World** exercise is still not represented in this folder. The table below inventories the 24 files currently present in GitHub. File presence alone does not imply that every listed file passed its test suite.
 
 | # | Exercise file |
 |---:|---|
@@ -522,10 +559,15 @@ The Exercism account has reached **20 completed exercises**, confirmed by earnin
 | 17 | [Tisbury Treasure Hunt](Exercism/Tisbury_Treasure_Hunt.py) |
 | 18 | [Triangle](Exercism/Triangle.py) |
 | 19 | [Collatz Conjecture](Exercism/Collatz_Conjecture.py) |
+| 20 | [Bob](Exercism/bob.py) |
+| 21 | [Darts](Exercism/Darts.py) |
+| 22 | [Perfect Numbers](Exercism/Perfect_Numbers.py) |
+| 23 | [Raindrops](Exercism/Raindrops.py) |
+| 24 | [Reverse String](Exercism/Reverse_String.py) |
 
 **Completed on Exercism but not yet uploaded to this repository:** Hello World.
 
-**Platform milestone:** 20 Exercism exercises completed — Prolific badge earned. The repository archive currently tracks 19 solution files. The one completed exercise not yet archived is Hello World.
+**Platform milestone:** 22 Exercism exercises completed — Prolific badge earned. The repository archive currently tracks 24 solution files. The completed exercise not yet archived is Hello World. Five additional files are present from Day 20; their test status is recorded individually above.
 
 ---
 
