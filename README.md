@@ -6,9 +6,9 @@ This repository documents the concepts I study, the exercises I implement, the p
 
 ## Current Snapshot
 
-**Last updated:** December 26, 2026  
-**Personal study day:** Day 18  
-**Personal study week:** Week 03 completed; Week 04 starts December 27, 2026  
+**Last updated:** December 27, 2026  
+**Personal study day:** Day 19  
+**Personal study week:** Week 03 completed; Personal Week 04 started December 27, 2026  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub  
 **Study schedule:** 6 days per week
 
@@ -17,11 +17,11 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Problem Set 0 | Completed |
 | CS50P Problem Set 1 | Completed |
 | CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
-| CS50P Problem Set 3 — Exceptions | In progress: Fuel Gauge and Taqueria uploaded; Grocery List passed CS50 Check |
-| CS50P Shorts | First five Shorts and all Loops Shorts completed; first Exceptions Short watched |
-| Exercism Queue / Lists practice | Seven exercises completed; all tests passed |
+| CS50P Problem Set 3 — Exceptions | All four exercises implemented; Grocery List and Outdated passed CS50 Check; Fuel Gauge and Taqueria results not confirmed |
+| CS50P Shorts | First five foundational Shorts, all Loops Shorts, and all three Exceptions Shorts completed |
+| Exercism overall progress | **20 exercises completed**; earned the **Prolific** badge on Exercism |
 | Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
-| Independent Python practice | Ongoing |
+| Exercism GitHub archive | 19 Python solution files currently tracked in this repository; the completed **Hello World** exercise is not yet represented in this folder |
 
 Progress is recorded conservatively: implemented does not automatically mean tested, and tested does not automatically mean accepted by a platform.
 
@@ -34,7 +34,7 @@ Progress is recorded conservatively: implemented does not automatically mean tes
 | Week 00 | Functions and Variables | Completed |
 | Week 01 | Conditionals | Completed |
 | Week 02 | Loops | Lecture, Shorts, and Problem Set completed |
-| Week 03 | Exceptions | Lecture studied; first Exceptions Short watched; Problem Set 3 in progress |
+| Week 03 | Exceptions | Lecture and all three Shorts completed; all four Problem Set 3 exercises implemented; confirmed Check50 passes recorded below |
 | Week 04 | Libraries | Not started |
 | Week 05 | Unit Tests | Not started |
 | Week 06 | File I/O | Not started |
@@ -52,7 +52,7 @@ Completed the first five Shorts:
 4. List Comprehensions
 5. Dictionary Comprehensions
 
-Also completed all Shorts for the Loops topic. On December 26, 2026, started the Exceptions Shorts and watched the first video.
+Also completed all Shorts for the Loops topic. On December 27, 2026, completed all three Exceptions Shorts: Debugging, Handling Exceptions, and Raising Exceptions.
 
 ---
 
@@ -100,13 +100,16 @@ Problem Set 2 is completed; all five required exercises listed above passed CS50
 
 ### Problem Set 3 — Exceptions
 
-**In progress**
+**Implementation completed**
+
+All four exercises have been implemented. Confirmed CS50 Check results are recorded individually below; an uploaded solution is not treated as passed unless its result is confirmed.
 
 | Exercise / file | Main concepts | Status |
 |---|---|---|
 | [Fuel Gauge](Problem%20Sets/Problem%20Set%203/fuel.py) | Parsing a fraction, integer conversion, exception handling, input retry, percentage calculation, rounding, and conditional output | Implemented and uploaded; CS50 Check result not confirmed |
 | [Grocery List](Problem%20Sets/Problem%20Set%203/grocery.py) | Lists, input normalization with `upper()`, `EOFError`, sorting, removing duplicates with `dict.fromkeys()`, and counting occurrences with `count()` | Passed CS50 Check |
 | [Taqueria](Problem%20Sets/Problem%20Set%203/taqueria.py) | Dictionaries, membership checks, `title()`, accumulating totals, formatted currency output, and `EOFError` | Implemented and uploaded; CS50 Check result not confirmed |
+| [Outdated](Problem%20Sets/Problem%20Set%203/outdated.py) | Dictionary lookup, string parsing, input validation, exception handling, and formatted date output | Passed CS50 Check on December 27, 2026 |
 
 ---
 
@@ -423,13 +426,49 @@ Worked on the Exceptions problem set and completed the third personal study week
 
 **CS50P Shorts:**
 
-- Started the Exceptions Shorts and watched the first video.
+- Completed all three Exceptions Shorts: Debugging, Handling Exceptions, and Raising Exceptions.
 
 **Personal study milestone:**
 
 - Day 18 completed.
 - Personal Week 03 completed (Days 13–18).
-- Personal Week 04 is scheduled to begin on December 27, 2026.
+- Personal Week 04 began on December 27, 2026.
+
+
+### Personal Week 04 — Day 19
+
+**Date:** December 27, 2026  
+**Status:** Completed
+
+#### Day 19 — Completing CS50P Exceptions and Outdated
+
+Completed the remaining CS50P Exceptions learning materials and worked through the Outdated problem.
+
+**Lecture and Shorts:**
+- Completed the CS50P Exceptions lecture.
+- Completed all three Exceptions Shorts:
+  1. Debugging
+  2. Handling Exceptions
+  3. Raising Exceptions
+
+**Problem Set 3:**
+- Completed the implementation of all four exercises: Fuel Gauge, Taqueria, Grocery List, and Outdated.
+- Confirmed that Outdated passed CS50 Check on December 27, 2026.
+- Grocery List was previously confirmed as passed.
+- Fuel Gauge and Taqueria remain listed as implemented; their CS50 Check results are not recorded as confirmed here.
+
+**Concepts reinforced through Outdated:**
+- Using a dictionary to map month names to month numbers.
+- Parsing two different date formats.
+- Using strip(), split(), and replace() to normalize and parse input.
+- Validating month and day ranges.
+- Handling invalid input with ValueError, try, except, and else.
+- Re-prompting with while True, continue, and break.
+- Formatting output with f-strings and zero-padding (:02).
+
+**File:** [Day 19 — Outdated practice](week-03/Day_19.py)
+
+**Milestone:** The Exceptions lecture and all Exceptions Shorts are now complete. Personal Week 04 started on December 27, while the official CS50P Week 04 topic (Libraries) remains upcoming.
 
 ---
 
@@ -449,10 +488,18 @@ Worked on the Exceptions problem set and completed the third personal study week
 | Little Sister's Vocabulary | Functions implemented; tests not confirmed |
 | Make Word Groups | Practiced; platform submission / test result not confirmed |
 | Card Games | Functions implemented; test result not confirmed |
+| Cater Waiter | Solution uploaded; test result not confirmed |
+| Chaitana's Colossal Coaster | Solution uploaded; test result not confirmed |
+| Collatz Conjecture | Solution uploaded on December 27, 2026; test result not confirmed |
+| Grains | Solution uploaded on December 26, 2026; test result not confirmed |
+| Leap | Solution uploaded; test result not confirmed |
+| Locomotive Engineer | Solution uploaded; test result not confirmed |
+| Making the Grade | Solution uploaded; test result not confirmed |
+| Tisbury Treasure Hunt | Solution uploaded; test result not confirmed |
 
 ### Exercism Practice Archive
 
-The repository currently contains **18 uploaded Exercism Python exercise files**. This index records what is present in GitHub; file upload alone does not imply that every exercise has passed the Exercism test suite.
+The Exercism account has reached **20 completed exercises**, confirmed by earning the **Prolific** badge. The GitHub `Exercism/` folder currently contains **19 uploaded Python solution files**. The missing archived exercise is **Hello World**. The table below is an inventory of the 19 files currently present in GitHub; Hello World is recorded separately because its solution file has not been uploaded. File presence alone does not imply that every listed file passed its test suite.
 
 | # | Exercise file |
 |---:|---|
@@ -474,8 +521,11 @@ The repository currently contains **18 uploaded Exercism Python exercise files**
 | 16 | [Meltdown Mitigation](Exercism/Meltdown_Mitigation.py) |
 | 17 | [Tisbury Treasure Hunt](Exercism/Tisbury_Treasure_Hunt.py) |
 | 18 | [Triangle](Exercism/Triangle.py) |
+| 19 | [Collatz Conjecture](Exercism/Collatz_Conjecture.py) |
 
-For verified completion counts, refer to the Exercism dashboard and record only exercises whose tests have been submitted and passed.
+**Completed on Exercism but not yet uploaded to this repository:** Hello World.
+
+**Platform milestone:** 20 Exercism exercises completed — Prolific badge earned. The repository archive currently tracks 19 solution files. The one completed exercise not yet archived is Hello World.
 
 ---
 
@@ -553,7 +603,8 @@ Concepts included loops, conditions, counters, list comprehensions, `round()`, `
 - `week-00/` — Personal Week 01 archive and its six study days.
 - `week-01/` — Personal practice files and review work.
 - `week-02/` — CS50P Loops lecture notes and progress.
-- `week-03/` to `week-09/` — Folders reserved for later CS50P topics.
+- `week-03/` — Exceptions course README and Day 19 personal practice file.
+- `week-04/` to `week-09/` — Folders reserved for later CS50P topics.
 - `Elzero_Course/` — Earlier Python learning material, kept separate from CS50P.
 
 ## Learning Workflow
