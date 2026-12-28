@@ -1,14 +1,18 @@
-
 def classify(number):
-    numbers = list(range(1 , number//2 + 1 ))
-    b = list(range(2 ,number // 2 + 2, 2))
-    if sum(numbers) == number:
+    if number < 1:
+        raise ValueError("Classification is only possible for positive integers.")
+
+    d = []
+
+    for i in range(1, number // 2 + 1):
+        if number % i == 0:
+            d.append(i)
+
+    b = sum(d)
+
+    if b == number:
         return "perfect"
-    elif sum(b) == number:
+    elif b > number:
         return "abundant"
     else:
         return "deficient"
-
-
-number = int(input())
-print(classify(number))
