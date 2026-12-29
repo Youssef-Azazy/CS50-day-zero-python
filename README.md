@@ -7,7 +7,7 @@ This repository documents the concepts I study, the exercises I implement, the p
 ## Current Snapshot
 
 **Last updated:** December 29, 2026  
-**Personal study day:** Day 20  
+**Personal study day:** Day 21  
 **Personal study week:** Personal Week 04 in progress (started December 27, 2026)  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub  
 **Study schedule:** 6 days per week
@@ -36,7 +36,7 @@ Progress is recorded conservatively: implemented does not automatically mean tes
 | Week 01 | Conditionals | Completed |
 | Week 02 | Loops | Lecture, Shorts, and Problem Set completed |
 | Week 03 | Exceptions | Lecture and all three Shorts completed; all four Problem Set 3 exercises implemented; confirmed Check50 passes recorded below |
-| Week 04 | Libraries | In progress; Emojize passed and submitted |
+| Week 04 | Libraries | In progress; first 30 minutes of the lecture completed; Emojize passed and submitted |
 | Week 05 | Unit Tests | Not started |
 | Week 06 | File I/O | Not started |
 | Week 07 | Regular Expressions | Not started |
@@ -529,6 +529,26 @@ Practiced the following Python concepts:
 - Reading command-line arguments with `sys.argv`.
 - Using the `emoji` library and its alias language option to convert emoji shortcodes.
 - Practiced the Exercism Pangram problem using a loop and counter, Sets with `all()`, and `issuperset()`; completion and test acceptance are not confirmed.
+
+### Personal Week 04 — Day 21
+
+**Date:** December 29, 2026  
+**Status:** In progress
+
+#### Day 21 — CS50P Libraries and Python Standard Library Practice
+
+**CS50P Libraries:**
+- Completed the first 30 minutes of the Libraries lecture.
+- Completed and successfully submitted the Emojize problem from Problem Set 4; all check50 tests passed.
+
+**Python concepts practiced:**
+- Generating random selections with `random.choice()` and random integers with `random.randint()`.
+- Creating a dictionary with 10 unique keys using a `while` loop and checking key membership.
+- Exploring an alternative approach using `random.shuffle()` to shuffle a list before iterating over it.
+- Calculating the arithmetic mean with `statistics.mean()`.
+- Inspecting command-line arguments with `sys.argv`.
+- Using the external `emoji` library and `emoji.emojize()` with `language="alias"` to convert emoji shortcodes and aliases.
+- Practicing the Exercism Pangram problem with a loop and counter, Sets, `all()`, and `issuperset()`; exercise completion and test acceptance are not confirmed.
 
 ## Independent Practice — Exercism
 
