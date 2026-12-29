@@ -19,7 +19,7 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
 | CS50P Problem Set 3 — Exceptions | All four exercises implemented; Grocery List and Outdated passed CS50 Check; Fuel Gauge and Taqueria results not confirmed |
 | CS50P Shorts | First five foundational Shorts, all Loops Shorts, and all three Exceptions Shorts completed |
-| Exercism overall progress | **22 exercises completed**; earned the **Prolific** badge on Exercism (20 previously confirmed + 2 additional Day 20 passes) |
+| Exercism overall progress | **24 exercises completed**; earned the **Prolific** badge on Exercism (22 previously confirmed + 2 additional Day 20 passes) |
 | Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
 | Exercism GitHub archive | **24 Python solution files** currently tracked in this repository; the completed **Hello World** exercise is not yet represented in this folder |
 
@@ -542,7 +542,7 @@ Worked on five Exercism exercises and uploaded their solution files to the repos
 
 ### Exercism Practice Archive
 
-The Exercism account has reached **22 completed exercises**: 20 previously confirmed completions plus the two additional Day 20 exercises, Raindrops and Perfect Numbers, whose tests passed. The GitHub `Exercism/` folder currently contains **24 uploaded Python solution files**. The completed **Hello World** exercise is still not represented in this folder. The table below inventories the 24 files currently present in GitHub. File presence alone does not imply that every listed file passed its test suite.
+The Exercism account has reached **24 completed exercises**: 22 previously confirmed completions plus the two additional Day 20 exercises, Raindrops and Perfect Numbers, whose tests passed. The GitHub `Exercism/` folder currently contains **24 uploaded Python solution files**. The completed **Hello World** exercise is still not represented in this folder. The table below inventories the 24 files currently present in GitHub. File presence alone does not imply that every listed file passed its test suite.
 
 | # | Exercise file |
 |---:|---|
@@ -573,7 +573,7 @@ The Exercism account has reached **22 completed exercises**: 20 previously confi
 
 **Completed on Exercism but not yet uploaded to this repository:** Hello World.
 
-**Platform milestone:** 22 Exercism exercises completed — Prolific badge earned. The repository archive currently tracks 24 solution files. The completed exercise not yet archived is Hello World. Five additional files are present from Day 20; their test status is recorded individually above.
+**Platform milestone:** 24 Exercism exercises completed — Prolific badge earned. The repository archive currently tracks 24 solution files. The completed exercise not yet archived is Hello World. Five additional files are present from Day 20; their test status is recorded individually above.
 
 ---
 
