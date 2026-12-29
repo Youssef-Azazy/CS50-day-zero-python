@@ -535,7 +535,28 @@ Practiced the following Python concepts:
 **Date:** December 29, 2026  
 **Status:** In progress
 
-#### Day 21 — CS50P Libraries and Python Standard Library Practice
+#### Day 21 — CS50P Libraries, Python Standard Library, and Exercism Practice
+
+**Exercism — Pangram (practice; not yet confirmed as completed):**
+
+Worked on the Pangram problem, which checks whether a sentence contains every letter of the English alphabet.
+
+Explored three implementations:
+
+1. **Loop and counter:** Created a Set from `string.ascii_lowercase`, iterated over the 26 letters, checked each letter against `sentence.lower()`, and counted the matches.
+2. **Set membership with `all()`:** Converted the lowercased sentence into a Set, then used `all()` with a generator expression to verify that every lowercase English letter is present.
+3. **Set comparison with `issuperset()`:** Converted the sentence into a Set and checked whether it contains the complete lowercase English alphabet using `issuperset()`.
+
+**Concepts practiced:**
+- Creating Sets and using them to remove duplicate characters.
+- Case normalization with `lower()`.
+- Iterating over `string.ascii_lowercase`.
+- Checking membership with `in`.
+- Using `all()` with a generator expression.
+- Comparing Sets with `issuperset()`.
+- Understanding that punctuation, spaces, and repeated letters do not prevent the alphabet-coverage check.
+
+**Progress note:** These were learning and implementation exercises. Passing the Exercism test suite and completing the platform exercise have not been confirmed.
 
 **CS50P Libraries:**
 - Completed the first 30 minutes of the Libraries lecture.
@@ -548,7 +569,7 @@ Practiced the following Python concepts:
 - Calculating the arithmetic mean with `statistics.mean()`.
 - Inspecting command-line arguments with `sys.argv`.
 - Using the external `emoji` library and `emoji.emojize()` with `language="alias"` to convert emoji shortcodes and aliases.
-- Practicing the Exercism Pangram problem with a loop and counter, Sets, `all()`, and `issuperset()`; exercise completion and test acceptance are not confirmed.
+- Practicing the Exercism Pangram problem through three approaches; exercise completion and test acceptance are not confirmed.
 
 ## Independent Practice — Exercism
 
