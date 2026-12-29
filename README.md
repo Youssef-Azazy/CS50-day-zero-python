@@ -6,7 +6,7 @@ This repository documents the concepts I study, the exercises I implement, the p
 
 ## Current Snapshot
 
-**Last updated:** December 28, 2026  
+**Last updated:** December 29, 2026  
 **Personal study day:** Day 20  
 **Personal study week:** Personal Week 04 in progress (started December 27, 2026)  
 **Environment:** Python 3.13 · Visual Studio Code · Git · GitHub  
@@ -18,6 +18,7 @@ This repository documents the concepts I study, the exercises I implement, the p
 | CS50P Problem Set 1 | Completed |
 | CS50P Problem Set 2 — Loops | Completed; all five exercises passed CS50 Check |
 | CS50P Problem Set 3 — Exceptions | All four exercises implemented; Grocery List and Outdated passed CS50 Check; Fuel Gauge and Taqueria results not confirmed |
+| CS50P Problem Set 4 — Libraries | Emojize passed all check50 tests and was successfully submitted with submit50 |
 | CS50P Shorts | First five foundational Shorts, all Loops Shorts, and all three Exceptions Shorts completed |
 | Exercism overall progress | **24 exercises completed**; earned the **Prolific** badge on Exercism (22 previously confirmed + 2 additional Day 20 passes) |
 | Exercism Triangle | Completed; all exercise tests passed on December 23, 2026 |
@@ -35,7 +36,7 @@ Progress is recorded conservatively: implemented does not automatically mean tes
 | Week 01 | Conditionals | Completed |
 | Week 02 | Loops | Lecture, Shorts, and Problem Set completed |
 | Week 03 | Exceptions | Lecture and all three Shorts completed; all four Problem Set 3 exercises implemented; confirmed Check50 passes recorded below |
-| Week 04 | Libraries | Not started |
+| Week 04 | Libraries | In progress; Emojize passed and submitted |
 | Week 05 | Unit Tests | Not started |
 | Week 06 | File I/O | Not started |
 | Week 07 | Regular Expressions | Not started |
@@ -112,6 +113,14 @@ All four exercises have been implemented. Confirmed CS50 Check results are recor
 | [Outdated](Problem%20Sets/Problem%20Set%203/outdated.py) | Dictionary lookup, string parsing, input validation, exception handling, and formatted date output | Passed CS50 Check on December 27, 2026 |
 
 ---
+
+### Problem Set 4 — Libraries
+
+**In progress**
+
+| Exercise / file | Main concepts | Status |
+|---|---|---|
+| [Emojize](Problem%20Sets/Problem%20Set%204/emojize.py) | Importing and using an external library; reading user input; converting emoji shortcodes and aliases with `emoji.emojize()` | Passed all CS50 Check tests and successfully submitted with `submit50` on December 29, 2026 |
 
 ## Personal Learning Timeline
 
@@ -510,6 +519,17 @@ Worked on five Exercism exercises and uploaded their solution files to the repos
 
 ---
 
+## Python Practice — December 29, 2026
+
+Practiced the following Python concepts:
+
+- Dictionaries with unique keys and random values.
+- Random selection with `random.choice()`, `random.randint()`, and shuffling a list with `random.shuffle()`.
+- Calculating an arithmetic mean with `statistics.mean()`.
+- Reading command-line arguments with `sys.argv`.
+- Using the `emoji` library and its alias language option to convert emoji shortcodes.
+- Practiced the Exercism Pangram problem using a loop and counter, Sets with `all()`, and `issuperset()`; completion and test acceptance are not confirmed.
+
 ## Independent Practice — Exercism
 
 | Exercise | Progress |
@@ -539,6 +559,7 @@ Worked on five Exercism exercises and uploaded their solution files to the repos
 | Perfect Numbers | Passed Exercism tests on December 28, 2026; the committed GitHub file is an earlier draft and needs synchronization |
 | Raindrops | Passed Exercism tests on December 28, 2026 |
 | Reverse String | Implemented and uploaded on December 28, 2026; test result not confirmed |
+| Pangram | Practiced multiple approaches on December 29, 2026; completion and test result not confirmed |
 
 ### Exercism Practice Archive
 
